@@ -1,3 +1,11 @@
 _site/
 .sass-cache/
 
+
+# Local files
+.DS_Store
+.Rhistory
+.RData
+.env
+.env.*
+assets/js/music-data(OG).js

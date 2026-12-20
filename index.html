@@ -1,429 +1,1195 @@
-<!DOCTYPE HTML>
-<!--
-	Prologue by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1P000K38J4"></script>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1018">
+  <meta name="description" content="Stephen Akwaowo — sports analytics, research, tools, and the interests behind the work.">
+  <title>Stephen Akwaowo </title>
+  <link rel="icon" id="site-favicon" href="favicons/hbk.ico" sizes="any">
+
+
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  (() => {
+    const favicons = [
+      "hbk.ico",
+      "ai-bubblegum.ico",
+      "blonde.ico",
+      "moss.ico",
+      "hal9000.ico",
+      "ai-listening.ico",
+      "static-shock.ico"
+    ];
 
-  gtag('config', 'G-1P000K38J4');
+    const day = new Date().getDay();
+    document.getElementById("site-favicon").href =
+      `favicons/${favicons[day]}`;
+  })();
 </script>
-		<title>Stephen Akwaowo</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
-		<link rel="icon" type="image/png" sizes="32x32" href="assets/images/kobefavi.png">
-	</head>
-	<body class="is-preload">
-
-		<!-- Header -->
-			<div id="header">
-
-				<div class="top">
-
-					<!-- Logo -->
-						<div id="logo">
-							<span class="image avatar48"><img src="images/avatar.jpg" alt="" /></span>
-							<h1 id="title">Stephen Akwaowo</h1>
-							<p>Data Analytics</p>
-						</div>
-
-					<!-- Nav -->
-						<nav id="nav">
-							<ul>
-								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Home</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Portfolio</span></a></li>
-								<li><a href="#resume" id="resume-link"><span class="icon solid fa-user">Resume</span></a></li>
-								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
-							</ul>
-						</nav>
-
-				</div>
-
-				<div class="bottom">
-
-					<!-- Social Icons -->
-						<ul class="icons">
-							<li><a href="http://twitter.com/stephenakwaowo" target="_blank" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="https://www.linkedin.com/in/stephen-akwaowo-16603a178/"target="_blank" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
-							<li><a href="http://github.com/stephenakwaowo"target="_blank" class="icon brands fa-github"><span class="label">Github</span></a></li>
-							<li><a href="https://medium.com/@stephenak24"target="_blank" class="icon brands fa-medium"><span class="label">Medium</span></a></li>
-							<li><a href="stephenak24@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-						</ul>
-
-				</div>
-
-			</div>
-
-		<!-- Main -->
-			<div id="main">
-
-				<!-- Home -->
-					<section id="top" class="one dark cover">
-						<div class="container">
-
-						<header class="major">
-							<h2>Stephen Akwaowo</h2>
-							<p>Rawls College of Business, Texas Tech University | stephenak24@gmail.com</p>
-								<p><br />
-								</p>
-							</header>
-
-							<footer>
-
-							</footer>
-
-						</div>
-					</section>
-
-										<!-- Portfolio -->
-		<section id="portfolio" class="two">
-			<div class="container">
-
-				<header>
-					<h2>Portfolio</h2>
-				</header>
-
-				<p class="now">
-					<span class="label">Currently working on:</span>
-					NBA Player Similarity &amp; Archetype Engine
-				</p>
-
-				<!-- Main Projects -->
-				<div class="row">
-
-					<!-- ΔiVB+ Project -->
-					<div class="col-4 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://stephenakwaowo.substack.com/p/introducing-ivb-a-context-adjusted"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/ivb_portfolio_loop.gif"
-									alt="ΔiVB+ project preview showing the article cover, 2025 leaderboard, and model residual plot"
-								/>
-
-								<h6>
-									Context-Adjusted Induced Vertical Break Metric (ΔiVB⁺)
-								</h6>
-
-								<p>
-									Developed a context-adjusted four-seam fastball metric using
-									XGBoost to estimate expected induced vertical break from release
-									geometry, spin characteristics, velocity, and approach angle.
-									Article includes model explanation and a searchable 2025 MLB
-									leaderboard.
-								</p>
-							</a>
-						</article>
-					</div>
-
-					<!-- NBA Player Similarity Engine -->
-					<div class="col-4 col-12-mobile">
-						<article class="item">
-							<a href="#portfolio" class="image fit">
-								<img
-									id="nba-wip-gif"
-									src="images/lebron_lance.gif"
-									alt="NBA Player Similarity and Archetype Engine"
-								/>
-
-								<h6>
-									NBA Player Similarity &amp; Archetype Engine
-									<span class="wip">🚧 Under Construction</span>
-								</h6>
-
-								<p>
-									Developing a role-aware NBA player similarity tool that identifies
-									stylistic comparisons through shot profile, usage, playmaking,
-									efficiency, and defensive indicators. Designed to support player
-									archetypes, evaluation, and roster-construction analysis.
-								</p>
-							</a>
-						</article>
-					</div>
-
-					<!-- MLB Batter Analysis Dashboard -->
-					<div class="col-4 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://stephenakwaowo.shinyapps.io/mlb_batter_analysis_dashboard/"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/radar_chart_ss.jpg"
-									alt="MLB Batter Analysis Dashboard"
-								/>
-
-								<h6>MLB Batter Analysis Dashboard</h6>
-
-								<p>
-									Interactive Shiny application for the Clustering MLB Hitters
-									project, featuring Gaussian Mixture Models, sequential
-									dimensionality reduction, and the BONDS Index.
-								</p>
-							</a>
-						</article>
-					</div>
-
-					<!-- Clustering MLB Hitters Documentation -->
-					<div class="col-4 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://stephenakwaowo.github.io/mlbclustering.html"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/documentation_image.jpg"
-									alt="Clustering MLB Hitters project documentation"
-								/>
-
-								<h6>Clustering MLB Hitters Documentation</h6>
-
-								<p>
-									Technical documentation covering Gaussian Mixture Models,
-									sequential dimensionality reduction, the BONDS Index, and the
-									development of the accompanying Shiny application.
-								</p>
-							</a>
-						</article>
-					</div>
-
-					<!-- 2022 NBA MVP Predictor -->
-					<div class="col-4 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://github.com/stephenakwaowo/MVP-Predictor"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/1980s_mvp.png"
-									alt="2022 NBA MVP Predictor"
-								/>
-
-								<h6>2022 NBA MVP Predictor</h6>
-
-								<p>
-									Machine-learning project comparing XGBoost, linear regression,
-									and random forest models to predict NBA MVP voting outcomes.
-								</p>
-							</a>
-						</article>
-					</div>
-
-				</div>
-
-				<!-- More of My Work -->
-				<header class="portfolio-subheader">
-					<h3>More of My Work</h3>
-
-					<p>
-						Code, writings, and visualizations.
-					</p>
-				</header>
-
-				<div class="row">
-
-					<!-- GitHub -->
-					<div class="col-3 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://github.com/stephenakwaowo"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/github_page.jpg"
-									alt="Stephen Akwaowo GitHub profile"
-								/>
-
-								<h6>GitHub</h6>
-
-							</a>
-						</article>
-					</div>
-
-					<!-- Substack -->
-					<div class="col-3 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://stephenakwaowo.substack.com/"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/substack.jpg"
-									alt="Steph's Scorebook Substack"
-								/>
-
-								<h6>Substack</h6>
-							</a>
-						</article>
-					</div>
-
-					<!-- Tableau -->
-					<div class="col-3 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://public.tableau.com/app/profile/stephen.akwaowo"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/Tableau_Page.jpg"
-									alt="Stephen Akwaowo Tableau Public profile"
-								/>
-
-								<h6>Tableau</h6>
-							</a>
-						</article>
-					</div>
-
-					<!-- Medium -->
-					<div class="col-3 col-12-mobile">
-						<article class="item">
-							<a
-								href="https://medium.com/@stephenak24"
-								target="_blank"
-								rel="noopener noreferrer"
-								class="image fit"
-							>
-								<img
-									src="images/Medium_Page.jpg"
-									alt="Stephen Akwaowo Medium profile"
-								/>
-
-								<h6>Medium</h6>
-
-							</a>
-						</article>
-					</div>
-
-				</div>
-
-			</div>
-		</section>
-
-				<!-- Resume -->
-					<section id="resume" class="three">
-						<div class="container">
-
-							<header>
-								<h2>Resume</h2>
-							</header>
-
-							<a href="https://stephenakwaowo.github.io/Resume_of_Stephen_Akwaowo.pdf"target="_blank" class="image featured"><img src="images/resume25.jpg" alt="" /></a>
-							
-
-							<p></p>
-
-						</div>
-					</section>
-
-				<!-- Contact -->
-					<section id="contact" class="four">
-						<div class="container">
-
-							<header>
-								<h2>Contact</h2>
-							</header>
-
-							<p>Reach me by email, LinkedIn, or send a message below.</p>
-
-							<form action="https://formsubmit.co/53dcc202f83afe2fb3fa400ea9c35078" method="POST">
-								<div class="row">
-									<!-- Honeypot -->
-									<input type="text" name="_honey" style="display: none;">
-
-									<!-- Disable Captcha -->
-									<input type="hidden" name="_captcha" value="false">
-
-									<div class="col-6 col-12-mobile"><input type="text" name="name" placeholder="Name" /></div>
-									<div class="col-6 col-12-mobile"><input type="text" name="email" placeholder="Email" /></div>
-									<div class="col-12">
-										<textarea name="message" placeholder="Message"></textarea>
-									</div>
-									<div class="col-12">
-										<button type="submit">Send Message</button>
-									</div>
-								</div>
-							</form>
-
-						</div>
-					</section>
-
-			</div>
-
-
-			<p class="signature">Built by Stephen · Ongoing</p>
-
-		<!-- Footer -->
-			<div id="footer">
-
-				<!-- Copyright -->
-					<ul class="copyright">
-						<li>&copy; Original Template and Design: <a href="http://html5up.net">HTML5 UP</a></li>
-					</ul>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>	
-			<script>
-	const nbaGifs = [
-		"images/lebron_lance.gif",
-		"images/dirk.gif",
-		"images/brodie.gif",
-		"images/brodie_2.gif",
-		"images/brodie_3.gif",
-		"images/brodie_4.gif",
-		"images/brodie_5.gif",
-		"images/brodie_6.gif",
-		"images/brodie_7.gif",
-		"images/brodie_8.gif",
-		"images/brodie_9.gif",
-		"images/brodie_10.gif"
-	];
-
-	const nbaGif = document.getElementById("nba-wip-gif");
-
-	function updateNbaGif() {
-		const thirtyMinutes = 30 * 60 * 1000;
-		const timeBlock = Math.floor(Date.now() / thirtyMinutes);
-		const gifIndex = timeBlock % nbaGifs.length;
-
-		if (nbaGif) {
-			nbaGif.src = nbaGifs[gifIndex];
-		}
-	}
-
-	updateNbaGif();
-
-	setInterval(updateNbaGif, 60 * 1000);
-</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/sa-portfolio-v2.css">
+  <link rel="stylesheet" href="assets/css/film-shelf-v2.css">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1P000K38J4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-1P000K38J4');
+  </script>
+<script src="assets/js/films-data.js" defer></script>
+<script src="assets/js/music-data.js" defer></script>
+<script src="assets/js/music-engine.js" defer></script>
+<script src="assets/js/tv-data.js" defer></script>
+<script src="assets/js/sa-portfolio-v2.js" defer></script>
+<script src="assets/js/sa-music-ui.js" defer></script>
+<script src="assets/js/film-shelf-v2.js" defer></script>
+  <style>
+    .era-choice-label { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; }
+    .era-choice-years { font-size: 0.68em; font-weight: 400; line-height: 1.2; white-space: nowrap; opacity: 0.76; }
+  </style>
+
+
+
+  <style id="sa-explore-style">
+    .sa-explore-nav { min-width: 0; }
+    .sa-explore-toggle {
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:12px 14px; border:1px solid rgba(155,92,255,.32);
+      border-radius:6px; background:rgba(155,92,255,.09); color:#c6a5ff;
+      font:600 14px/1.3 'DM Sans',sans-serif; cursor:pointer; list-style:none;
+      transition:background .2s,border-color .2s;
+    }
+    .sa-explore-toggle::-webkit-details-marker { display:none; }
+    .sa-explore-toggle::marker { content:""; }
+    .sa-explore-toggle:hover,.sa-explore-nav:has(.sa-explore-link[aria-current]) .sa-explore-toggle {
+      background:rgba(155,92,255,.16); border-color:rgba(155,92,255,.58);
+    }
+    .sa-explore-label { display:flex; align-items:center; gap:9px; }
+    .sa-explore-signal { width:6px; height:6px; border-radius:50%; background:#b68aff; box-shadow:0 0 9px #9b5cff; flex:none; }
+    .sa-explore-chevron { width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor; transform:rotate(-45deg); transition:transform .2s; flex:none; }
+    .sa-explore-nav[open] .sa-explore-chevron { transform:rotate(45deg); }
+    .sa-explore-links { margin:6px 0 2px 11px; border-left:1px solid rgba(155,92,255,.27); padding-left:7px; }
+    .primary-nav .sa-explore-link { display:block; font-size:13px; font-weight:500; line-height:1.35; padding:9px 12px; text-align:right; border-radius:4px; }
+    .primary-nav .sa-explore-link:hover,.primary-nav .sa-explore-link[aria-current] { color:#d1b3ff; background:rgba(155,92,255,.10); }
+    .primary-nav .nav-link[aria-current] { color:#d1b3ff; }
+    .sa-film-feature {
+      display:inline-flex; align-items:center; gap:18px; max-width:100%;
+      margin-top:28px; padding:6px 0; color:var(--ink);
+    }
+    .sa-film-feature-art {
+      display:flex; align-items:center; gap:4px; flex-shrink:0;
+      padding:0 0 3px; border-bottom:1px solid rgba(224,227,236,.18);
+    }
+    .sa-film-feature-art img {
+      width:52px; height:65px; object-fit:cover; border-radius:2px;
+      box-shadow:0 3px 9px rgba(0,0,0,.35);
+      transition:transform .22s ease,box-shadow .22s ease;
+    }
+    .sa-film-feature-copy { display:flex; flex-direction:column; gap:5px; min-width:0; }
+    .sa-film-feature-copy strong {
+      font:400 23px/1.15 'Libre Caslon Display',Georgia,serif;
+      letter-spacing:.005em; color:var(--ink);
+    }
+    .sa-film-feature-meta { display:flex; flex-wrap:wrap; align-items:center; gap:8px; font:400 12px/1.4 'DM Sans',sans-serif; color:var(--muted); }
+    .sa-film-feature-action { color:#bd9bff; transition:color .2s; }
+    .sa-film-feature:hover .sa-film-feature-action,.sa-film-feature:focus-visible .sa-film-feature-action { color:#decaff; }
+    .sa-film-feature-art img:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 14px #0006;
+    }    @media(min-width:1001px) {
+      .hero .hero-content { padding:55px 0 43px; }
+      .work-section { padding-top:72px; }
+    }
+    @media (max-width:1000px) {
+      .site-header .nav-wrap { min-height:64px; gap:14px; justify-content:space-between; }
+      .site-header .menu-toggle { display:flex; gap:8px; align-items:center; background:none; border:0; color:var(--ink); font:700 12px 'DM Sans',sans-serif; order:3; }
+      .site-header .primary-nav { display:none; position:absolute; top:100%; left:0; right:0; margin:0; padding:12px 18px; flex-direction:column; align-items:stretch; gap:4px; background:#22242e; border-bottom:1px solid var(--line); max-height:calc(100dvh - 64px); overflow-y:auto; }
+      .site-header .primary-nav.open { display:flex; }
+      .primary-nav .sa-explore-link { text-align:left; padding-left:16px; }
+      .sa-explore-links { margin-left:16px; }
+    }
+    @media(max-width:680px) {
+      .sa-film-feature { gap:12px; margin-top:22px; }
+      .sa-film-feature-art { gap:3px; }
+      .sa-film-feature-art img { width:40px; height:50px; }
+      .sa-film-feature-copy strong { font-size:20px; }
+      .sa-film-feature-meta { font-size:11px; gap:5px; }
+      .hero .hero-content { padding:38px 0 32px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+    .sa-film-feature-art img:hover {
+        transform: none;
+    }
+    }
+    @media (min-width: 681px) {
+    .sa-film-feature {
+        gap: 24px;
+    }
+
+    .sa-film-feature-art img {
+        width: 70px;
+        height: 87px;
+    }
+
+    .sa-film-feature-copy strong {
+        font-size: 30px;
+    }
+
+    .sa-film-feature-meta {
+        font-size: 14px;
+    }
+}
+.sa-explore-signal {
+    animation: explore-breathe 1.6s ease-in-out infinite;
+}
+
+@keyframes explore-breathe {
+    0%, 100% {
+        opacity: 0.65;
+        transform: scale(1);
+        box-shadow: 0 0 4px #9b5cff66;
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+        box-shadow: 0 0 12px #b68aff,
+                    0 0 22px #9b5cffb3;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sa-explore-signal {
+        animation: none;
+    }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#portfolio">Skip to selected work</a>
+  <div class="film-grain" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+
+      <button class="sidebar-toggle"
+              id="sidebar-toggle"
+              type="button"
+              aria-label="Collapse sidebar"
+              aria-expanded="true"
+              aria-controls="primary-navigation">
+          ☰
+      </button>
+
+
+      <a class="mark" href="#home" aria-label="Stephen Akwaowo, Home">
+
+          <img class="sidebar-profile"
+              src="images/profile.jpg"
+              alt="Portrait of Stephen Akwaowo">
+
+          <span class="sidebar-name">Stephen Akwaowo</span>
+
+          <small>SPORTS / ANALYTICS</small>
+
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">MENU <span aria-hidden="true">☰</span></button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+
+          <a class="nav-link" href="#home">Home</a>
+
+          <a class="nav-link" href="#portfolio">Portfolio</a>
+
+          <a class="nav-link" href="#resume">Résumé</a>
+
+          <details class="sa-explore-nav" open>
+            <summary class="sa-explore-toggle">
+              <span class="sa-explore-label"><span class="sa-explore-signal" aria-hidden="true"></span>Explore</span>
+              <span class="sa-explore-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="sa-explore-links">
+              <a class="nav-link sa-explore-link" href="#explore-music">Music</a>
+              <a class="nav-link sa-explore-link" href="#explore-tv">Television</a>
+              <a class="nav-link sa-explore-link" href="#film-shelf">Film Collection</a>
+            </div>
+          </details>
+
+          <a class="nav-link" href="#about">About</a>
+
+          <a class="nav-link" href="#contact">Contact</a>
+
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+
+        <div class="hero-lamp" aria-hidden="true"></div>
+
+        <div class="hero-content">
+
+            <h1 id="hero-title">Stephen Akwaowo</h1>
+
+            <p class="hero-lead">Sports Analytics &amp; Research</p>
+
+            <a class="sa-film-feature" href="#off-clock" aria-label="Explore the physical media collection, music and television">
+              <span class="sa-film-feature-art" aria-hidden="true">
+                <img src="images/film-covers/002.webp" alt="">
+                <img src="images/film-covers/048.webp" alt="">
+                <img src="images/film-covers/055.webp" alt="">
+              </span>
+              <span class="sa-film-feature-copy">
+                <strong>Physical media collection</strong>
+                <span class="sa-film-feature-meta">77 films <span aria-hidden="true">·</span> <span class="sa-film-feature-action">Explore <span aria-hidden="true">↗</span></span></span>
+              </span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="work-section container" id="portfolio" aria-labelledby="work-title">
+      <div class="section-heading">
+          <h2 id="work-title">Portfolio</h2>
+      </div>
+    <div class="work-layout">
+        <article class="feature-work work-panel" data-appear>
+          <div class="feature-copy">
+            <div class="card-meta"><span class="status status-live">PUBLISHED RESEARCH</span><span> BASEBALL</span></div>
+            <h3>ΔiVB⁺</h3>
+            <p class="feature-subtitle">Context-adjusted induced vertical break.</p>
+            <p>A four-seam fastball metric that measures ride relative to expectation using release geometry, spin, velocity, and approach angle. Includes a searchable 2025 leaderboard.</p>
+            <div class="tag-row"><span>XGBoost</span><span>Pitch modeling</span><span>Statcast</span></div>
+            <a class="text-link" href="https://stephenakwaowo.substack.com/p/introducing-ivb-a-context-adjusted" target="_blank" rel="noopener noreferrer">Read the research <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="feature-art" href="https://stephenakwaowo.substack.com/p/introducing-ivb-a-context-adjusted" target="_blank" rel="noopener noreferrer" aria-label="Read the ΔiVB+ research">
+            <span class="art-label">BASEBALL </span>
+            <img src="images/ivb_portfolio_loop.gif" data-fallback="assets/preview/ivb.webp" alt="Preview from the ΔiVB+ project showing modeling and leaderboard material" loading="eager">
+            <span class="art-caption">ACTUAL RIDE − EXPECTED RIDE <span>↗</span></span>
+          </a>
+        </article>
+
+        <article class="project-card work-panel" data-appear>
+          <div class="project-image project-nba"><img src="images/lebron_lance.gif" data-fallback="assets/preview/nba.webp" id="nba-wip-gif" alt="Basketball footage preview for the NBA player similarity project" loading="lazy"><span class="project-index">BASKETBALL</span></div>
+          <div class="project-copy"><span class="status status-progress">IN DEVELOPMENT</span><h3>NBA Player Similarity &amp; Archetype Engine</h3><p>Role-aware stylistic comparisons built from shot profiles, usage, playmaking, efficiency, and defensive indicators.</p><div class="tag-row"><span>Player evaluation</span><span>Modeling</span></div><span class="text-link subdued">Build in progress <span aria-hidden="true">↗</span></span></div>
+        </article>
+
+        <article class="project-card work-panel" data-appear>
+          <div class="project-image project-mlb"><img src="images/radar_chart_ss.jpg" data-fallback="assets/preview/mlb.webp" alt="MLB Batter Analysis Dashboard preview" loading="lazy"><span class="project-index">BASEBALL</span></div>
+          <div class="project-copy"><span class="status status-live">INTERACTIVE TOOL</span><h3>MLB Batter Analysis Dashboard</h3><p>Explore hitter clusters using Gaussian mixture models, sequential dimensionality reduction, and the BONDS Index.</p><div class="tag-row"><span>R Shiny</span><span>Clustering</span></div><a class="text-link" href="https://stephenakwaowo.shinyapps.io/mlb_batter_analysis_dashboard/" target="_blank" rel="noopener noreferrer">Launch the dashboard <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="project-card compact-card work-panel" data-appear>
+          <div class="project-image"><img src="images/documentation_image.jpg" data-fallback="assets/preview/docs.webp" alt="Clustering MLB Hitters technical documentation" loading="lazy"><span class="project-index">TECHNICAL WRITING</span></div>
+          <div class="project-copy"><h3>Clustering MLB Hitters — Documentation</h3><p>Methods, dimensionality reduction strategy, model development, and supporting technical detail.</p><a class="text-link" href="mlbclustering.html" target="_blank" rel="noopener noreferrer">Read methodology <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="project-card compact-card work-panel" data-appear>
+          <div class="project-image"><img src="images/1980s_mvp.png" data-fallback="assets/preview/mvp.webp" alt="2022 NBA MVP Predictor visualization" loading="lazy"><span class="project-index">BASKETBALL</span></div>
+          <div class="project-copy"><h3>2022 NBA MVP Predictor</h3><p>An earlier modeling project comparing XGBoost, linear regression, and random forest methods for MVP voting.</p><a class="text-link" href="https://github.com/stephenakwaowo/MVP-Predictor" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+
+      <div class="platforms" aria-label="More work and writing">
+        <span class="platform-label">MORE OF MY WORK</span>
+        <a href="https://github.com/stephenakwaowo" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://stephenakwaowo.substack.com/" target="_blank" rel="noopener noreferrer">Substack ↗</a>
+        <a href="https://public.tableau.com/app/profile/stephen.akwaowo" target="_blank" rel="noopener noreferrer">Tableau ↗</a>
+        <a href="https://medium.com/@stephenak24" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+      </div>
+    </section>
+
+<section class="resume-section container" id="resume">
+
+    <div class="section-heading">
+        <h2>Résumé</h2>
+    </div>
+
+    <a class="resume-preview"
+       href="Resume_of_Stephen_Akwaowo.pdf"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img src="images/resume25.jpg"
+             alt="Preview of Stephen Akwaowo's résumé"
+             loading="lazy">
+
+    </a>
+
+    <div class="resume-links">
+
+        <a href="Resume_of_Stephen_Akwaowo.pdf"
+           target="_blank"
+           rel="noopener noreferrer">View résumé ↗</a>
+
+        <a href="Resume_of_Stephen_Akwaowo.pdf"
+           download>Download PDF ↓</a>
+
+    </div>
+
+</section>
+
+
+
+    <section class="offclock-section container" id="off-clock" aria-labelledby="offclock-title">
+        <div class="section-heading offclock-heading">
+            <h2 id="offclock-title">Explore</h2>
+        </div>
+          <div class="era-selector"><span class="mono-label">EXPLORE AN ERA</span><div class="era-buttons" role="group" aria-label="Choose media hardware era"><button type="button" data-era-choice="auto" aria-pressed="true">Daily rotation</button><button type="button" data-era-choice="1970s" aria-pressed="false"><span class="era-choice-label"><span>1970s</span><small class="era-choice-years">1970–1979</small></span></button><button type="button" data-era-choice="1980s" aria-pressed="false"><span class="era-choice-label"><span>1980s</span><small class="era-choice-years">1980–1989</small></span></button><button type="button" data-era-choice="1990s" aria-pressed="false"><span class="era-choice-label"><span>1990s</span><small class="era-choice-years">1990–1998</small></span></button><button type="button" data-era-choice="Y2K" aria-pressed="false"><span class="era-choice-label"><span>Y2K</span><small class="era-choice-years">1999–2004</small></span></button><button type="button" data-era-choice="2000s" aria-pressed="false"><span class="era-choice-label"><span>2000s</span><small class="era-choice-years">2005–2009</small></span></button><button type="button" data-era-choice="2020s" aria-pressed="false"><span class="era-choice-label"><span>Modern</span><small class="era-choice-years">2010–Present</small></span></button></div><p id="era-selection-note" aria-live="polite"></p></div>
+<div class="media-grid">
+        <article class="media-panel jukebox-panel" id="explore-music" aria-labelledby="jukebox-heading">
+          <div class="media-panel-head"><span>STATION 01 / THE JUKEBOX</span><span class="led-dot" aria-hidden="true"></span></div>
+          <h3 id="jukebox-heading">On Rotation<span class="accent-dot">.</span></h3>
+<p class="station-era" id="jukebox-era-label"></p>
+
+
+
+<div class="music-device walkman-device"
+     data-device="walkman">
+
+    <div class="walkman-body">
+
+        <div class="walkman-header">
+            <div>
+                <strong>AKWA</strong>
+                <small>STEREO CASSETTE PLAYER</small>
+            </div>
+
+            <span class="walkman-led"></span>
+        </div>
+
+        <div class="walkman-window">
+
+            <div class="cassette-tape">
+
+                <div class="cassette-label">
+                    <strong>STEPHEN'S ROTATION</strong>
+                    <span>A / 60</span>
+                </div>
+
+                <div class="cassette-reels">
+
+                    <div class="cassette-reel">
+                        <span></span>
+                    </div>
+
+                    <div class="cassette-reel">
+                        <span></span>
+                    </div>
+
+                </div>
+
+                <div class="cassette-bottom"></div>
+
+            </div>
+
+        </div>
+
+        <div class="walkman-footer">
+
+            <span class="walkman-brand">
+                AKWA STEREO 80
+            </span>
+
+            <div class="walkman-controls">
+
+                <button type="button"
+                        data-music-action="play"
+                        aria-label="Play cassette"
+                        aria-pressed="false">▶</button>
+
+                <button type="button"
+                        data-music-action="pause"
+                        aria-label="Stop cassette">■</button>
+
+                <span class="music-device-status">
+                    STOP
+                </span>
+
+            </div>
+
+        </div>
+
+        <span class="walkman-jack"
+              aria-hidden="true"></span>
+
+    </div>
+
+    <p class="music-hardware-caption">
+        1980s / PORTABLE STEREO
+    </p>
+
+</div>
+
+
+
+<div class="music-device boombox-device"
+     data-device="boombox">
+
+    <div class="boombox-body">
+
+        <div class="boombox-handle"
+             aria-hidden="true"></div>
+
+        <div class="boombox-antenna"
+             aria-hidden="true"></div>
+
+        <div class="boombox-cd-lid">
+            COMPACT DISC
+        </div>
+
+        <div class="boombox-front">
+
+
+
+            <div class="boombox-speaker-section">
+
+                <div class="boombox-speaker">
+                    <div class="boombox-cone"></div>
+                </div>
+
+                <span>BASS REFLEX</span>
+
+            </div>
+
+
+
+            <div class="boombox-center">
+
+                <span class="boombox-brand">
+                    AKWA MEGA BASS
+                </span>
+
+                <div class="boombox-lcd">
+
+                    <small>STEREO</small>
+
+                    <div class="boombox-lcd-row">
+
+                        <strong class="music-device-status">
+                            STOP
+                        </strong>
+
+                        <div class="boombox-meter"
+                             aria-hidden="true">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="boombox-cassette">
+
+                    <div class="boombox-tape">
+
+                        <div class="cassette-reel">
+                            <span></span>
+                        </div>
+
+                        <div class="cassette-reel">
+                            <span></span>
+                        </div>
+
+                    </div>
+
+                    <small>AUTO STOP</small>
+
+                </div>
+
+
+
+                <div class="boombox-controls">
+
+                    <button type="button"
+                            data-music-action="play"
+                            aria-label="Play boombox"
+                            aria-pressed="false">▶</button>
+
+                    <button type="button"
+                            data-music-action="pause"
+                            aria-label="Stop boombox">■</button>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="boombox-speaker-section">
+
+                <div class="boombox-speaker">
+                    <div class="boombox-cone"></div>
+                </div>
+
+                <span>STEREO SOUND</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="music-hardware-caption">
+        1990s / PORTABLE HI-FI
+    </p>
+
+</div>
+
+
+
+<div class="music-device discman-device"
+     data-device="discman"
+     data-disc-color="glacier-blue">
+
+    <div class="discman-body">
+
+        <div class="discman-header">
+            <strong>AKWA</strong>
+            <small>PORTABLE DIGITAL AUDIO</small>
+        </div>
+
+        <div class="discman-window">
+
+            <div class="discman-cd">
+
+                <div class="discman-cd-print">
+                    <strong>ON ROTATION</strong>
+                    <small>COMPACT DISC</small>
+                </div>
+
+                <div class="discman-cd-hole"></div>
+
+            </div>
+
+            <span class="discman-hinge"
+                  aria-hidden="true"></span>
+
+        </div>
+
+        <div class="discman-console">
+
+            <div class="discman-lcd">
+                <small>ESP · DIGITAL</small>
+
+                <strong class="music-device-status">
+                    STOP
+                </strong>
+            </div>
+
+            <div class="discman-controls">
+
+                <button type="button"
+                        data-music-action="play"
+                        aria-label="Play CD"
+                        aria-pressed="false">▶</button>
+
+                <button type="button"
+                        data-music-action="pause"
+                        aria-label="Stop CD">■</button>
+
+            </div>
+
+        </div>
+
+        <span class="discman-brand">
+            AKWA CD DIGITAL / ESP
+        </span>
+
+    </div>
+
+    <p class="music-hardware-caption">
+        Y2K / TRANSLUCENT DIGITAL AUDIO
+    </p>
+
+    <div class="discman-color-picker"
+         role="group"
+         aria-label="Discman colorway">
+
+        <div class="discman-color-heading">
+            <span>COLORWAY</span>
+            <strong id="discman-color-name">
+                Glacier Blue
+            </strong>
+        </div>
+
+        <div class="discman-swatches">
+
+            <button type="button"
+                    data-disc-color="glacier-blue"
+                    aria-label="Glacier Blue"
+                    aria-pressed="true"></button>
+
+            <button type="button"
+                    data-disc-color="atomic-purple"
+                    aria-label="Atomic Purple"
+                    aria-pressed="false"></button>
+
+            <button type="button"
+                    data-disc-color="jungle-green"
+                    aria-label="Jungle Green"
+                    aria-pressed="false"></button>
+
+            <button type="button"
+                    data-disc-color="fire-orange"
+                    aria-label="Fire Orange"
+                    aria-pressed="false"></button>
+
+            <button type="button"
+                    data-disc-color="smoke"
+                    aria-label="Smoke"
+                    aria-pressed="false"></button>
+
+            <button type="button"
+                    data-disc-color="ice-clear"
+                    aria-label="Ice Clear"
+                    aria-pressed="false"></button>
+            <button type="button"
+                    data-disc-color="bubblegum-pink"
+                    aria-label="Bubblegum Pink"
+                    aria-pressed="false">
+                </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="music-device ipod-device"
+     data-device="ipod"
+     data-ipod-color="blue">
+
+    <div class="ipod-body">
+
+        <div class="ipod-top">
+            <span class="ipod-hold"></span>
+            <span class="ipod-jack"></span>
+        </div>
+
+        <div class="ipod-screen">
+
+            <div class="ipod-screen-header">
+
+                <strong id="ipod-screen-title">
+                    iPod
+                </strong>
+
+                <span class="ipod-battery"
+                      aria-hidden="true"></span>
+
+            </div>
+
+            <div id="ipod-screen-content"
+                 class="ipod-screen-content"
+                 aria-live="polite">
+            </div>
+
+        </div>
+
+
+
+        <div class="ipod-wheel"
+             role="group"
+             aria-label="iPod click wheel">
+
+            <button type="button"
+                    id="ipod-menu"
+                    class="ipod-wheel-menu">
+                MENU
+            </button>
+
+            <button type="button"
+                    id="ipod-prev"
+                    class="ipod-wheel-prev"
+                    aria-label="Previous menu item">
+                ◀◀
+            </button>
+
+            <button type="button"
+                    id="ipod-select"
+                    class="ipod-wheel-select"
+                    aria-label="Select">
+            </button>
+
+            <button type="button"
+                    id="ipod-next"
+                    class="ipod-wheel-next"
+                    aria-label="Next menu item">
+                ▶▶
+            </button>
+
+            <button type="button"
+                    id="ipod-play-toggle"
+                    class="ipod-wheel-play"
+                    aria-label="Play or pause">
+                ▶Ⅱ
+            </button>
+
+        </div>
+
+        <span class="ipod-brand">
+            AKWA Nano
+        </span>
+
+    </div>
+
+    <p class="music-hardware-caption">
+        2000s / DIGITAL MUSIC REVOLUTION
+    </p>
+
+    <div class="ipod-color-picker"
+         role="group"
+         aria-label="iPod aluminum finish">
+
+        <div class="ipod-color-heading">
+            <span>FINISH</span>
+            <strong id="ipod-color-name">Blue</strong>
+        </div>
+
+        <div class="ipod-swatches">
+
+            <button type="button"
+                    data-ipod-color="silver"
+                    aria-label="Silver"
+                    aria-pressed="false"></button>
+
+            <button type="button"
+                    data-ipod-color="blue"
+                    aria-label="Blue"
+                    aria-pressed="true"></button>
+
+            <button type="button"
+                    data-ipod-color="pink"
+                    aria-label="Pink"
+                    aria-pressed="false"></button>
+
+            <button type="button"
+                    data-ipod-color="green"
+                    aria-label="Green"
+                    aria-pressed="false"></button>
+
+            <button type="button"
+                    data-ipod-color="gold"
+                    aria-label="Gold"
+                    aria-pressed="false"></button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="music-device sa-music-device" data-device="streaming">
+  <div class="sa-music-shell">
+    <div class="sa-music-header"><strong>SA <span>music</span></strong><small>ON ROTATION / 2020s</small></div>
+    <div class="sa-music-feature">
+      <div class="sa-music-art"><img id="sa-music-art" alt="Recording thumbnail" hidden><span aria-hidden="true">♫</span></div>
+      <div class="sa-music-meta"><small>NOW PLAYING</small><strong id="sa-music-title">Select a song</strong><span id="sa-music-artist"></span><small id="sa-music-album"></small></div>
+    </div>
+    <input id="sa-music-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Playback position" disabled>
+    <div class="sa-music-times"><span id="sa-music-elapsed">0:00</span><span id="sa-music-duration">0:00</span></div>
+    <div class="sa-music-controls">
+      <button id="sa-music-shuffle" type="button" aria-label="Shuffle" aria-pressed="false" title="Shuffle">⤨</button>
+      <button id="sa-music-prev" type="button" aria-label="Previous song">◀◀</button>
+      <button id="sa-music-toggle" type="button" aria-label="Play">▶</button>
+      <button id="sa-music-next" type="button" aria-label="Next song">▶▶</button>
+      <button id="sa-music-repeat" type="button" aria-label="Repeat song" aria-pressed="false" title="Repeat song">↻</button>
+    </div>
+    <div class="sa-music-library-head"><strong>Explore the collection</strong><small id="sa-music-count"></small></div>
+    <input id="sa-music-search" type="search" placeholder="Search songs, artists, albums" aria-label="Search music library">
+    <div class="sa-music-filters" role="group" aria-label="Filter by era"></div>
+    <div id="sa-music-library" class="sa-music-library"></div>
+  </div>
+  <p class="music-hardware-caption">2020s / SA MUSIC</p>
+</div>
+
+<div class="turntable-layout">
+            <div class="turntable"><div class="platter"><div class="record" id="vinyl-record"><div class="record-label"><span>STEPHEN'S</span><strong>ROTATION</strong><small>SIDE A / SIDE B</small></div></div><div class="spindle" aria-hidden="true"></div></div><button class="tonearm" id="tonearm-btn" type="button" aria-label="Toggle music playback" aria-pressed="false"><span class="arm-stem"></span><span class="arm-head"></span></button><span class="turntable-small">AKWA HI-FI 33 · 33⅓ RPM</span></div>
+            <div class="turntable-info"><p class="mono-label">NOW SPINNING</p><strong>Stephen's selection</strong><p id="jukebox-status" aria-live="polite">Needle up. Explore the music archive.</p><button class="small-action" id="jukebox-play" type="button">♪ Lower needle / Play</button><button class="quiet-action" id="jukebox-pause" type="button" disabled>Pause / Lift needle</button></div>
+          </div>
+
+<div class="music-test-station" id="music-player-station">
+
+    <span class="mono-label">NOW PLAYING / SA MUSIC</span>
+
+    <div class="music-test-info">
+        <strong id="music-test-title">Select a song</strong>
+        <span id="music-test-artist">—</span>
+        <small id="music-test-album">—</small>
+    </div>
+
+    <div class="music-test-controls">
+
+        <button type="button" id="music-test-prev"
+                aria-label="Previous song">◀◀</button>
+
+        <button type="button" id="music-test-play"
+                aria-label="Play">▶</button>
+
+        <button type="button" id="music-test-pause"
+                aria-label="Pause">Ⅱ</button>
+
+        <button type="button" id="music-test-next"
+                aria-label="Next song">▶▶</button>
+
+    </div>
+
+    <div class="music-test-timeline">
+
+        <progress id="music-test-progress"
+                  value="0" max="100"></progress>
+
+        <div class="music-test-time">
+            <span id="music-test-elapsed">0:00</span>
+            <span id="music-test-duration">0:00</span>
+        </div>
+
+    </div>
+
+    <div id="music-test-video">
+        <div id="music-youtube-player"></div>
+    </div>
+
+    <p id="music-test-status" aria-live="polite">
+        Press Play to initialize YouTube.
+    </p>
+
+    <a id="music-test-link"
+       target="_blank"
+       rel="noopener noreferrer">
+        Listen on YouTube ↗
+    </a>
+
+</div>
+        </article>
+
+        <article class="media-panel tv-panel" id="explore-tv" aria-labelledby="tv-heading">
+          <div class="media-panel-head"><span>STATION 02 / THE ARCHIVE TV</span><span id="tv-live-indicator">POWER OFF</span></div>
+          <h3 id="tv-heading">Film Room<span class="accent-dot">.</span></h3>
+<p class="station-era" id="tv-era-label"></p>
+          <div class="tv-layout">
+            <div class="crt-tv"><div class="tv-screen" id="tv-screen"><div class="tv-standby"><small class="tv-power-hint">Press power on the remote</small></div></div>
+<div class="analog-controls">
+
+    <span class="analog-label">CHANNEL SELECT</span>
+
+    <div class="analog-tuner">
+
+        <button class="analog-dial"
+                id="analog-channel-dial"
+                type="button"
+                aria-label="Tune to next channel">
+        </button>
+
+    </div>
+
+    <span class="analog-channel-number"
+          id="analog-channel-number">01</span>
+
+    <div class="analog-tune-buttons">
+        <button id="analog-prev"
+                type="button"
+                aria-label="Previous channel">−</button>
+
+        <button id="analog-next"
+                type="button"
+                aria-label="Next channel">+</button>
+    </div>
+
+    <button class="analog-power"
+            id="analog-power"
+            type="button"
+            aria-label="Toggle television power"
+            aria-pressed="false">
+    </button>
+
+    <span class="analog-label">OFF / ON</span>
+
+    <div class="analog-speaker"
+         aria-hidden="true"></div>
+
+</div>
+<div class="tv-under"><span>AKWA COLORVISION</span><span class="tv-status-light"></span></div></div>
+            <div class="tv-remote" aria-label="Television remote controls"><span class="remote-title">AKWA / REMOTE</span><button class="remote-power" type="button" id="tv-power" aria-label="Turn television on" aria-pressed="false">⏻</button><span class="remote-divider"></span>
+
+<div class="stream-remote">
+
+    <div class="stream-navigation">
+      <button id="stream-back"
+              type="button"
+              aria-label="Back">
+
+          <svg viewBox="0 0 24 24"
+              width="17"
+              height="17"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true">
+
+              <path d="M9 6L3 12L9 18"/>
+              <path d="M3 12H21"/>
+
+          </svg>
+
+      </button>
+
+
+        <button id="stream-home"
+                type="button"
+                aria-label="Streaming home">⌂</button>
+    </div>
+
+    <div class="stream-dpad"
+         role="group"
+         aria-label="Streaming navigation">
+
+        <button class="stream-up"
+                data-nav="-1"
+                type="button"
+                aria-label="Up">▲</button>
+
+        <button class="stream-left"
+                data-nav="-1"
+                type="button"
+                aria-label="Left">◀</button>
+
+        <button class="stream-ok"
+                id="stream-ok"
+                type="button">OK</button>
+
+        <button class="stream-right"
+                data-nav="1"
+                type="button"
+                aria-label="Right">▶</button>
+
+        <button class="stream-down"
+                data-nav="1"
+                type="button"
+                aria-label="Down">▼</button>
+    </div>
+
+    <div class="stream-shortcuts">
+
+        <button type="button"
+                data-category="NBA">NBA</button>
+
+        <button type="button"
+                data-category="MLB">MLB</button>
+
+        <button type="button"
+                data-category="FC">FC</button>
+
+        <button type="button"
+                data-category="FILM">FILM</button>
+
+    </div>
+
+    <span class="stream-brand">SA stream</span>
+
+    <span class="stream-tag"
+          aria-hidden="true"></span>
+
+</div>
+
+
+            <div class="remote-keypad" aria-label="Channel keypad">
+                <button type="button" data-channel="1">1</button>
+                <button type="button" data-channel="2">2</button>
+                <button type="button" data-channel="3">3</button>
+                <button type="button" data-channel="4">4</button>
+                <button type="button" data-channel="5">5</button>
+                <button type="button" data-channel="6">6</button>
+                <button type="button" data-channel="7">7</button>
+                <button type="button" data-channel="8">8</button>
+                <button type="button" data-channel="9">9</button>
+                <button type="button" data-channel="0">0</button>
+            </div>
+<button class="remote-channel" id="tv-next" type="button" aria-label="Next sports highlight">CH +</button><button class="remote-channel" id="tv-prev" type="button" aria-label="Previous sports highlight">CH −</button><small>CURATED FOOTAGE</small></div>
+          </div>
+          <div class="tv-color-picker" role="group" aria-label="Translucent television color">
+            <div class="tv-color-heading"><span>COLORWAY</span><output id="tv-color-name" aria-live="polite">Glacier Blue</output></div>
+            <div class="tv-color-swatches">
+              <button type="button" class="tv-color-swatch" data-color="glacier-blue" aria-label="Glacier Blue" title="Glacier Blue" aria-pressed="true"></button>
+              <button type="button" class="tv-color-swatch" data-color="atomic-purple" aria-label="Atomic Purple" title="Atomic Purple" aria-pressed="false"></button>
+              <button type="button" class="tv-color-swatch" data-color="jungle-green" aria-label="Jungle Green" title="Jungle Green" aria-pressed="false"></button>
+              <button type="button" class="tv-color-swatch" data-color="fire-orange" aria-label="Fire Orange" title="Fire Orange" aria-pressed="false"></button>
+              <button type="button" class="tv-color-swatch" data-color="smoke" aria-label="Smoke" title="Smoke" aria-pressed="false"></button>
+              <button type="button" class="tv-color-swatch" data-color="ice-clear" aria-label="Ice Clear" title="Ice Clear" aria-pressed="false"></button>
+              <button type="button" class="tv-color-swatch" data-color="bubblegum-pink" aria-label="Bubblegum Pink" title="Bubblegum Pink" aria-pressed="false"></button>
+            </div>
+          </div>
+          <div class="tv-program"><div><span class="mono-label" id="tv-channel-number">CH 01 / NBA</span><strong id="tv-program-name">LeBron's chase-down block</strong></div><a id="tv-open-youtube" href="https://www.youtube.com/watch?v=-zd62MxKXp8" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
+        </article>
+      </div>
+    <div class="film-section" id="film-shelf">
+    <div class="film-header">
+        <div>
+        <h3>The physical media <em>collection.</em></h3>
+        </div>
+
+        <div class="film-tools">
+        <span id="film-count">77 FILMS</span>
+        <button class="outline-button" id="browse-films" type="button">
+            Browse full collection <span aria-hidden="true">↗</span>
+        </button>
+        </div>
+    </div>
+
+    <div class="film-rail" id="film-rail" role="region" tabindex="0" aria-label="Horizontal shelf of films in Stephen's collection"></div>
+
+    <div class="film-rail-footer">
+        <span>SCROLL THE SHELF <span aria-hidden="true">→</span></span>
+        <a href="https://boxd.it/EpbIY" target="_blank" rel="noopener noreferrer">View original Letterboxd list ↗</a>
+    </div>
+    </div>
+
+</section>
+
+
+<section class="about-section" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>About</h2>
+        </div>
+
+        <div class="about-layout">
+
+            <div class="about-portrait">
+                <img src="images/about-profile.jpg"
+                     alt="Stephen Akwaowo"
+                     loading="lazy">
+            </div>
+
+            <div class="about-copy">
+
+                <p>I'm Stephen, a Texas Tech University graduate
+                    with a background in sports analytics,
+                    statistical modeling, and video technology.</p>
+
+                <p>During my time with the Boston Red Sox, I worked
+                with players and coaches, providing video and analytical
+                support for player development and game preparation.</p>
+
+                <p>My research interests primarily lie in baseball and basketball,
+                particularly player evaluation, performance analysis,
+                and the development of interactive analytical tools.</p>
+
+                <div class="tag-row">
+                    <span>Python</span>
+                    <span>R</span>
+                    <span>SQL</span>
+                    <span>Statistical Modeling</span>
+                    <span>Machine Learning</span>
+                </div>
+
+                <div class="about-links">
+                    <a href="Resume_of_Stephen_Akwaowo.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer">Résumé ↗</a>
+
+                    <a href="https://www.linkedin.com/in/stephen-akwaowo-16603a178/"
+                       target="_blank"
+                       rel="noopener noreferrer">LinkedIn ↗</a>
+
+                    <a href="https://github.com/stephenakwaowo"
+                       target="_blank"
+                       rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact-section container" id="contact">
+
+    <div class="section-heading">
+        <h2>Contact</h2>
+    </div>
+
+    <div class="contact-details">
+
+        <a href="mailto:stephenak24@gmail.com">
+            stephenak24@gmail.com ↗
+        </a>
+
+        <div class="contact-socials">
+
+            <a href="https://www.linkedin.com/in/stephen-akwaowo-16603a178/"
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+            <a href="https://github.com/stephenakwaowo"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+            <a href="https://stephenakwaowo.substack.com/"
+               target="_blank" rel="noopener noreferrer">Substack ↗</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+  <footer class="site-footer container">
+
+      <span>© <span id="year">2026</span> Stephen Akwaowo</span>
+
+      <a href="#home">Back to top ↑</a>
+
+  </footer>
+
+
+  <dialog class="film-dialog" id="film-dialog" aria-labelledby="film-dialog-title"><div class="dialog-head"><div><p class="mono-label">THE COMPLETE FILM SHELF</p><h2 id="film-dialog-title">77 films on the wall.</h2></div><button class="dialog-close" id="film-close" type="button" aria-label="Close film collection">×</button></div><div class="dialog-controls"><label for="film-search">Find a film <input type="search" id="film-search" placeholder="Search title or year…"></label><label for="film-filter">Collection type <select id="film-filter"><option value="all">All editions</option><option value="criterion">Criterion</option><option value="steelbook">Steelbook</option></select></label></div><p class="dialog-count" id="dialog-count" aria-live="polite"></p><div class="film-grid" id="film-grid"></div><div ></dialog>
+  <script>
+    (() => {
+      const nav = document.getElementById('primary-navigation');
+      if (!nav) return;
+      const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+      const update = () => {
+        const hash = location.hash || '#home';
+        links.forEach(link => {
+          if (link.hash === hash) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+        if (['#explore-music','#explore-tv','#film-shelf','#off-clock'].includes(hash)) {
+          const explore = nav.querySelector('.sa-explore-nav');
+          if (explore) explore.open = true;
+        }
+      };
+      update();
+      window.addEventListener('hashchange', update);
+    })();
+  </script>
+</body>
+</html>
