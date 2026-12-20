@@ -50,7 +50,7 @@
   const preferred={
     '1970s':['Stevie Wonder','As'],
     '1980s':['Michael Jackson','Billie Jean'],
-    '1990s':['Blackstreet','No Diggity'],
+    '1990s':['Montell Jordan','This Is How We Do It'],
     Y2K:['Outkast','Ms. Jackson'],
     '2000s':['Kanye West','Good Life']
   };
