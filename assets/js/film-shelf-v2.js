@@ -49,22 +49,19 @@
       } else artwork.classList.add('fs2-missing');
       return artwork;
     }
-    function openFilm(f,trigger) {
-      invoker=trigger;const a=ART[f.position];
-      const info=node('div','fs2-detail-info'), title=node('h2','fs2-title',f.name);
-      title.id='fs2-title';
-      const line=node('p','fs2-detail-meta',String(f.year)+'  ·  '+edition(f));
-      const artworkNote=node('p','fs2-art-note');
-      artworkNote.textContent=!a?'Image unavailable.':a.kind==='poster'?'Film poster shown.':'Packaging reference; exact pressing unconfirmed.';
-      const links=node('div','fs2-detail-links');
-      if(f.url)links.append(safeLink(f.url,'fs2-letterboxd','View on Letterboxd ↗'));
-      if(a?.source)links.append(safeLink(a.source,'fs2-source','Artwork source ↗'));
-      info.append(node('p','fs2-kicker','The physical collection'),title,line,artworkNote,links);
-      body.replaceChildren(makeArt(f,true),info);
-      if(!detail.open)detail.showModal();
-      close.focus({preventScroll:true});
-    }
-    function makeCard(f) {
+      function openFilm(f,trigger) {
+        invoker=trigger;const a=ART[f.position];
+        const info=node('div','fs2-detail-info'), title=node('h2','fs2-title',f.name);
+        title.id='fs2-title';
+        const line=node('p','fs2-detail-meta',String(f.year)+'  ·  '+edition(f));
+        const links=node('div','fs2-detail-links');
+        if(f.url)links.append(safeLink(f.url,'fs2-letterboxd','View on Letterboxd ↗︎'));
+        info.append(node('p','fs2-kicker','The physical collection'),title,line,links);
+        body.replaceChildren(makeArt(f,true),info);
+        if(!detail.open)detail.showModal();
+        close.focus({preventScroll:true});
+      }
+      function makeCard(f) {
       const button=node('button','film-slot fs2-card');button.type='button';
       button.dataset.position=String(f.position);button.dataset.edition=kind(f);
       button.setAttribute('aria-label',f.name+' ('+f.year+'), '+edition(f)+' — view details');
