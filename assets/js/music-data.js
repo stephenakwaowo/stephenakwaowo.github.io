@@ -6679,6 +6679,16 @@ window.SA_MUSIC = [
     "genre": "",
     "youtubeId": "Bs0geX9MDJU"
   },
+    {
+    "id": "sa-7xVUg9GmDfg",
+    "title": "Just for me",
+    "artist": "PinkPantheress",
+    "album": "to hell with it",
+    "year": 2021,
+    "era": "2020s",
+    "genre": "",
+    "youtubeId": "7xVUg9GmDfg"
+  },
   {
     "id": "sa-022255addba8",
     "title": "Blurred Lines",
@@ -6888,6 +6898,17 @@ window.SA_MUSIC = [
     "youtubeId": "vVXCtDXgfz0"
   },
   {
+    "id": "sa-d06cf2de19e6",
+    "title": "lose",
+    "artist": "Travis Scott",
+    "album": "Birds In The Trap Sing McKnight",
+    "year": 2016,
+    "era": "2020s",
+    "genre": "",
+    "youtubeId": "yjES98aUflA"
+  },
+
+    {
     "id": "sa-d06cf2de19e6",
     "title": "lose",
     "artist": "Travis Scott",

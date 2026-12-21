@@ -5859,3 +5859,14 @@
 @media(prefers-reduced-motion:reduce){
   .sa-music-device[data-editorial-ready="true"] .sa-expanded .sa-music-art{animation:none;}
 }
+
+.ipod-wheel-prev,
+.ipod-wheel-next,
+.ipod-wheel-play {
+    font-family: Arial, Helvetica, sans-serif;
+    font-variant-emoji: text;
+}
+button,
+a {
+    font-variant-emoji: text;
+}
