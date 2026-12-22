@@ -1000,78 +1000,87 @@ document.addEventListener('sa-music-state',event=>{ipodState=event.detail;ipodRe
 renderIpod();
 
 // ========================================
-// iPod — Saved aluminum finish
+// AKWA Nano — Saved finish and color
 // ========================================
+{
+    const picker = ipodDevice.querySelector('.ipod-color-picker');
+    const finishButtons = [...picker.querySelectorAll('.ipod-finish-options button')];
+    const colorButtons = [...picker.querySelectorAll('.ipod-swatches button')];
+    const colorName = picker.querySelector('#ipod-color-name');
+    const palettes = {
+        metallic: ['silver', 'black', 'purple', 'blue', 'green', 'yellow', 'orange', 'red', 'pink'],
+        gloss: ['silver', 'blue', 'pink', 'green', 'gold']
+    };
+    const get = key => {
+        try { return localStorage.getItem(key); } catch (_) { return null; }
+    };
+    const put = (key, value) => {
+        try { localStorage.setItem(key, value); } catch (_) {}
+    };
+    // Retain the previous metallic color storage key.
+    const keys = { metallic: 'sa_ipod_color', gloss: 'sa_ipod_gloss_color' };
+    const legacyColor = get(keys.metallic);
+    let finish = get('sa_ipod_finish');
+    if (!Object.prototype.hasOwnProperty.call(palettes, finish)) {
+        finish = legacyColor === 'gold' ? 'gloss' : 'metallic';
+    }
+    const remembered = {
+        metallic: palettes.metallic.includes(legacyColor) ? legacyColor : 'blue',
+        gloss: palettes.gloss.includes(get(keys.gloss)) ? get(keys.gloss) :
+               (palettes.gloss.includes(legacyColor) ? legacyColor : null)
+    };
 
-const ipodColorButtons =
-    $$('.ipod-swatches button');
+    function applyFinish(next, persist = false) {
+        if (!Object.prototype.hasOwnProperty.call(palettes, next)) return;
+        const previousColor = ipodDevice.dataset.ipodColor;
+        finish = next;
+        const allowed = palettes[finish];
+        const color = remembered[finish] ||
+            (allowed.includes(previousColor) ? previousColor : 'blue');
 
-const ipodColorStoreKey =
-    'sa_ipod_color';
+        remembered[finish] = color;
+        ipodDevice.dataset.ipodFinish = finish;
+        ipodDevice.dataset.ipodColor = color;
 
-function applyIpodColor(color, remember = false) {
+        finishButtons.forEach(button => {
+            button.setAttribute('aria-pressed',
+                String(button.dataset.ipodFinish === finish));
+        });
+        // Reorder the visible buttons to match each original palette.
+        const swatches = picker.querySelector('.ipod-swatches');
+        allowed.forEach(key => {
+            const button = colorButtons.find(b => b.dataset.ipodColor === key);
+            if (button) swatches.append(button);
+        });
+        colorButtons.forEach(button => {
+            const key = button.dataset.ipodColor;
+            button.hidden = !allowed.includes(key);
+            button.setAttribute('aria-pressed', String(key === color));
+        });
+        const selected = colorButtons.find(b => b.dataset.ipodColor === color);
+        colorName.textContent = selected ? selected.getAttribute('aria-label') : color;
 
-    const selected = ipodColorButtons.find(
-        button => button.dataset.ipodColor === color
-    );
-
-    if (!selected) return;
-
-    ipodDevice.dataset.ipodColor = color;
-
-    ipodColorButtons.forEach(button => {
-
-        button.setAttribute(
-            'aria-pressed',
-            String(button === selected)
-        );
-
-    });
-
-    $('#ipod-color-name').textContent =
-        selected.getAttribute('aria-label');
-
-    if (remember) {
-
-        try {
-            localStorage.setItem(
-                ipodColorStoreKey,
-                color
-            );
-        } catch (_) {}
-
+        if (persist) {
+            put('sa_ipod_finish', finish);
+            put(keys[finish], color);
+        }
     }
 
-}
-
-let savedIpodColor = 'blue';
-
-try {
-
-    savedIpodColor =
-        localStorage.getItem(ipodColorStoreKey)
-        || savedIpodColor;
-
-} catch (_) {}
-
-applyIpodColor('blue');
-applyIpodColor(
-    savedIpodColor === 'gold' ? 'yellow' : savedIpodColor,
-    savedIpodColor === 'gold'
-);
-
-ipodColorButtons.forEach(button => {
-
-    button.addEventListener('click', () => {
-
-        applyIpodColor(
-            button.dataset.ipodColor,
-            true
-        );
-
+    finishButtons.forEach(button => {
+        button.addEventListener('click', () => applyFinish(button.dataset.ipodFinish, true));
+    });
+    colorButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const color = button.dataset.ipodColor;
+            if (!palettes[finish].includes(color)) return;
+            remembered[finish] = color;
+            applyFinish(finish, true);
+        });
     });
 
-});
+    applyFinish(finish);
+}
+
 
   // ----- Archive Television: catalog and era-specific tuning -----
   const tvCatalog = Array.isArray(window.SA_TV) ? window.SA_TV : [];

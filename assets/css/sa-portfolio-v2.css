@@ -6070,3 +6070,118 @@ a.project-image {
 .ipod-device .ipod-color-picker {
     max-width: 340px;
 }
+
+/* AKWA Nano — dual finish selector. Append after the metallic finish CSS. */
+.ipod-device .ipod-finish-options {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+    padding: 3px;
+    border: 1px solid #ffffff15;
+    border-radius: 8px;
+    background: #10151c;
+}
+.ipod-device .ipod-finish-options button {
+    flex: 1;
+    padding: 7px 10px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background: transparent;
+    color: #a5aab5;
+    font: 700 11px 'Manrope', sans-serif;
+    cursor: pointer;
+}
+.ipod-device .ipod-finish-options button[aria-pressed="true"] {
+    background: #2b303b;
+    border-color: #ffffff20;
+    color: #f5f3f7;
+}
+.ipod-device .ipod-finish-options button:focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 2px;
+}
+.ipod-device .ipod-swatches button[hidden] { display: none !important; }
+
+/* Original five-color palette — exact values recovered from the original stylesheet. */
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color="blue"] {
+    --ipod-light: #a0cde2;
+    --ipod-mid: #83b4d1;
+    --ipod-dark: #518fae;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-swatches [data-ipod-color="blue"] {
+    background: linear-gradient(145deg, #a0cde2, #518fae);
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color="silver"] {
+    --ipod-light: #e0e1e3;
+    --ipod-mid: #c1c4c8;
+    --ipod-dark: #94999f;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-swatches [data-ipod-color="silver"] {
+    background: linear-gradient(145deg, #e0e1e3, #94999f);
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color="pink"] {
+    --ipod-light: #edb1c7;
+    --ipod-mid: #d990aa;
+    --ipod-dark: #bd708e;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-swatches [data-ipod-color="pink"] {
+    background: linear-gradient(145deg, #edb1c7, #bd708e);
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color="green"] {
+    --ipod-light: #b9d69b;
+    --ipod-mid: #a1c280;
+    --ipod-dark: #7b9e58;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-swatches [data-ipod-color="green"] {
+    background: linear-gradient(145deg, #b9d69b, #7b9e58);
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color="gold"] {
+    --ipod-light: #e0c99c;
+    --ipod-mid: #cdb480;
+    --ipod-dark: #b39a66;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-swatches [data-ipod-color="gold"] {
+    background: linear-gradient(145deg, #e0c99c, #b39a66);
+}
+
+
+/* Restore the original surface gradients, white wheel and dark wordmark.
+   No dimensions, screen styles or layout are changed. */
+.ipod-device[data-ipod-finish="gloss"] .ipod-body {
+    background:
+        repeating-linear-gradient(0deg, transparent 0 2px, #ffffff0c 2px 3px),
+        linear-gradient(90deg, var(--ipod-dark), var(--ipod-light) 12%,
+            var(--ipod-mid) 50%, var(--ipod-light) 88%, var(--ipod-dark));
+    box-shadow: inset 0 0 0 1px #ffffff66, inset 3px 0 5px #ffffff22,
+        5px 6px 0 var(--ipod-dark), 0 18px 25px #0007;
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color] .ipod-wheel {
+    background: radial-gradient(circle, #f7f7f4, #e5e6e2);
+    border-color: #b4b9b8;
+    box-shadow: inset 0 1px 3px #ffffff, 0 2px 3px #0003;
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color] .ipod-wheel button {
+    color: #858b8b;
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color] .ipod-wheel button:not(.ipod-wheel-select):active {
+    background: #d0d3ce;
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color] .ipod-wheel button:focus-visible {
+    outline-color: #52674d;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-wheel .ipod-wheel-select {
+    background: linear-gradient(145deg, var(--ipod-light), var(--ipod-mid));
+    border-color: var(--ipod-dark);
+    box-shadow: inset 0 1px 2px #ffffff55, 0 1px 3px #0002;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-wheel .ipod-wheel-select:active {
+    background: var(--ipod-dark);
+    transform: scale(.96);
+}
+.ipod-device[data-ipod-finish="gloss"][data-ipod-color] .ipod-brand {
+    color: #454c51;
+    text-shadow: none;
+}
+.ipod-device[data-ipod-finish="gloss"] .ipod-swatches {
+    justify-content: center;
+}
