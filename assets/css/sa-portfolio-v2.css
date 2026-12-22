@@ -6047,3 +6047,26 @@ a.project-image {
 }
 /* Remove redundant Nano slogan even on older markup. */
 .ipod-device > .music-hardware-caption { display: none; }
+
+/* AKWA Nano — Original Bubblegum Pink */
+
+.ipod-device[data-ipod-color="bubblegum"] {
+    --ipod-light: #edb1c7;
+    --ipod-mid: #d990aa;
+    --ipod-dark: #bd708e;
+}
+
+.ipod-device .ipod-swatches [data-ipod-color="bubblegum"] {
+    background: linear-gradient(
+        145deg,
+        #edb1c7,
+        #d990aa 52%,
+        #bd708e
+    );
+}
+
+/* Accommodate all ten finishes */
+
+.ipod-device .ipod-color-picker {
+    max-width: 340px;
+}
