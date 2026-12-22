@@ -5870,3 +5870,9 @@ button,
 a {
     font-variant-emoji: text;
 }
+
+a.project-image {
+    display: block;
+    cursor: pointer;
+    text-decoration: none;
+}
