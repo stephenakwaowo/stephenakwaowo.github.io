@@ -1325,6 +1325,12 @@ if (tvCabinet && !tvCabinet.parentElement.classList.contains('tv-cabinet-shell')
 
     replaceTvContent(iframe, channelOverlay);
     if(isModernTV())attachStreamPlayer(iframe);
+    
+    window.SA_ANALYTICS?.track('tv_program_load', {
+    program_title: current.title,
+    tv_channel: current.label,
+    tv_era: current.era || activeTvEra
+});
 
   }
   // Power transitions live on the screen itself, outside replaceChildren().
@@ -1712,6 +1718,12 @@ $$('[data-era-choice]').forEach(button => button.addEventListener('click', () =>
     $$('[data-era-choice]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     applyMusicModel();
     applyTelevisionModel();
+    const model = getDailyMusicModel();
+
+window.SA_ANALYTICS?.track('device_change', {
+    device_name: model.name,
+    music_era: model.era
+});
 }));
 
 })();

@@ -59,6 +59,12 @@
         info.append(node('p','fs2-kicker','The physical collection'),title,line,links);
         body.replaceChildren(makeArt(f,true),info);
         if(!detail.open)detail.showModal();
+
+        window.SA_ANALYTICS?.track('film_detail_view', {
+        film_title: f.name,
+        film_year: f.year,
+        film_edition: edition(f)
+    });
         close.focus({preventScroll:true});
       }
       function makeCard(f) {

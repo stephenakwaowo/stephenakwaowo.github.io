@@ -1,0 +1,202 @@
+
+/* SA Analytics — GA4 Event Tracking v1.0 */
+(() => {
+  'use strict';
+
+  const allowed = {
+    section_view: ['section_name'],
+    project_click: ['project_name', 'project_category'],
+    
+    resume_download: ['file_name'],
+    contact_click: ['contact_method'],
+    social_link_click: ['platform'],
+    song_play: ['song_title', 'artist', 'music_era'],
+    device_change: ['device_name', 'music_era'],
+    music_control: ['control_name', 'control_state'],
+    tv_program_play: ['program_title', 'tv_channel', 'tv_era'],
+    tv_channel_change: ['tv_channel', 'tv_era'],
+    film_detail_view: ['film_title', 'film_year', 'film_edition'],
+    film_external_click: ['film_title', 'platform'],
+    promo_click: ['promo_name'],
+    resume_view: ['file_name'],
+    tv_program_load: ['program_title', 'tv_channel', 'tv_era'],
+  };
+
+  const debug = new URLSearchParams(
+    window.location.search
+  ).get('sa_debug') === '1';
+
+  function track(eventName, params = {}) {
+    if (!Object.hasOwn(allowed, eventName)) return false;
+
+    const payload = {
+      site_version: '2.0'
+    };
+
+    for (const key of allowed[eventName]) {
+      const value = params[key];
+
+      if (typeof value === 'string' && value.trim()) {
+        payload[key] = value.trim().slice(0, 100);
+      } else if (typeof value === 'number' &&
+                 Number.isFinite(value)) {
+        payload[key] = value;
+      } else if (typeof value === 'boolean') {
+        payload[key] = String(value);
+      }
+    }
+
+    if (debug) {
+      payload.debug_mode = true;
+      console.log('[SA Analytics]', eventName, payload);
+    }
+
+    if (typeof window.gtag !== 'function') {
+      if (debug) console.warn('GA4 is not initialized.');
+      return false;
+    }
+
+    window.gtag('event', eventName, payload);
+    return true;
+  }
+
+  window.SA_ANALYTICS = Object.freeze({ track });
+
+
+// ========================================
+// SA Analytics — Automatic event listeners
+// ========================================
+
+function trackSection() {
+    const section = location.hash.slice(1) || 'home';
+    const names = {
+        home: 'Home',
+        portfolio: 'Portfolio',
+        resume: 'Resume',
+        'off-clock': 'Explore',
+        'explore-music': 'SA Music',
+        'explore-tv': 'AKWA VISION',
+        'film-shelf': 'Film Collection',
+        about: 'About',
+        contact: 'Contact'
+    };
+
+    if (names[section]) {
+        track('section_view', {
+            section_name: names[section]
+        });
+    }
+}
+
+trackSection();
+window.addEventListener('hashchange', trackSection);
+
+document.addEventListener('click', event => {
+    const link = event.target.closest?.('a[href]');
+    if (!link) return;
+
+    const href = link.getAttribute('href') || '';
+    const project = link.closest('.work-panel');
+
+    if (project) {
+        track('project_click', {
+            project_name: project.querySelector('h3')?.textContent,
+            project_category: project.querySelector(
+                '.project-index, .card-meta span:last-child'
+            )?.textContent
+        });
+    }
+
+    if (href.includes('Resume_of_Stephen_Akwaowo.pdf')) {
+        track(link.hasAttribute('download')
+            ? 'resume_download'
+            : 'resume_view', {
+            file_name: 'Resume_of_Stephen_Akwaowo.pdf'
+        });
+    }
+
+    if (href.startsWith('mailto:')) {
+        track('contact_click', {
+            contact_method: 'Email'
+        });
+    }
+
+    if (!project) {
+        const platforms = {
+            'github.com': 'GitHub',
+            'linkedin.com': 'LinkedIn',
+            'substack.com': 'Substack',
+            'tableau.com': 'Tableau',
+            'medium.com': 'Medium',
+            'boxd.it': 'Letterboxd',
+            'letterboxd.com': 'Letterboxd'
+        };
+
+        let host = '';
+        try {
+            host = new URL(link.href).hostname;
+        } catch (_) {}
+
+        for (const [domain, platform] of Object.entries(platforms)) {
+            if (host === domain || host.endsWith('.' + domain)) {
+                track('social_link_click', { platform });
+                break;
+            }
+        }
+    }
+
+    if (link.matches('.sa-film-feature')) {
+        track('promo_click', {
+            promo_name: 'Physical Media Collection'
+        });
+    }
+}, true);
+
+// Shared music engine tracking
+
+let lastSong = null;
+let recordedSong = false;
+let previousModes = {};
+
+document.addEventListener('sa-music-state', event => {
+    const data = event.detail;
+    const song = data?.track;
+
+    if (song) {
+        const key = song.id || song.youtubeId ||
+            `${song.artist}:${song.title}`;
+
+        if (key !== lastSong) {
+            lastSong = key;
+            recordedSong = false;
+        }
+
+        if (data.state === 'ended') {
+            recordedSong = false;
+        }
+
+        if (data.state === 'playing' && !recordedSong) {
+            recordedSong = track('song_play', {
+                song_title: song.title,
+                artist: song.artist,
+                music_era: song.era
+            });
+        }
+    }
+
+    for (const mode of ['shuffle', 'repeat']) {
+        if (typeof data?.[mode] !== 'boolean') continue;
+
+        if (mode in previousModes &&
+            previousModes[mode] !== data[mode]) {
+            track('music_control', {
+                control_name: mode,
+                control_state: data[mode] ? 'on' : 'off'
+            });
+        }
+
+        previousModes[mode] = data[mode];
+    }
+});
+
+})();
