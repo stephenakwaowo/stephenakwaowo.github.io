@@ -47,35 +47,69 @@ setSidebar(localStorage.getItem('sidebarCollapsed') === 'true');
     nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false');
   }));
 
-  // Retain original "new GIF every 30 minutes" behavior.
+    // NBA Project — Daily GIF Rotation
   const gifChoices = [
-    'images/lebron_lance.gif','images/dirk.gif','images/brodie.gif',
-    'images/brodie_2.gif','images/brodie_3.gif','images/brodie_4.gif',
-    'images/brodie_5.gif','images/brodie_6.gif','images/brodie_7.gif',
-    'images/brodie_8.gif','images/brodie_9.gif','images/brodie_10.gif'
+    'images/lebron_lance.gif',
+    'images/dirk.gif',
+    'images/brodie.gif',
+    'images/brodie_2.gif',
+    'images/brodie_3.gif',
+    'images/brodie_4.gif',
+    'images/brodie_5.gif',
+    'images/brodie_6.gif',
+    'images/brodie_7.gif',
+    'images/brodie_8.webp',
+    'images/brodie_9.gif',
+    'images/brodie_10.gif',
+    'images/luka.gif',
+    'images/luka2.gif',
+    'images/luka_happy.gif',
+    'images/luka_goat.gif',
+    'images/luka_alley.webp'
   ];
+
   let lastGifBlock = null;
+
   function updateGif() {
-    const block = Math.floor(Date.now() / (30 * 60 * 1000));
+    const today = new Date();
+
+    const block = Math.floor(
+      Date.UTC(
+        today.getFullYear(),
+        today.getMonth(),
+        today.getDate()
+      ) / 86400000
+    );
+
     if (block === lastGifBlock) return;
     lastGifBlock = block;
+
     const img = $('#nba-wip-gif');
-    if (img) { img.dataset.fallbackUsed = ''; img.src = gifChoices[block % gifChoices.length]; }
+
+    if (img) {
+      img.dataset.fallbackUsed = '';
+      img.src = gifChoices[block % gifChoices.length];
+    }
   }
-  // Images are in the existing public GitHub Pages repository; the preview uses screenshot fallback.
+
+  // Image fallback
   function bindPreviewFallback(img) {
     const useFallback = () => {
       if (img.dataset.fallbackUsed !== 'yes' && img.dataset.fallback) {
-        img.dataset.fallbackUsed = 'yes'; img.src = img.dataset.fallback;
+        img.dataset.fallbackUsed = 'yes';
+        img.src = img.dataset.fallback;
       }
     };
+
     img.addEventListener('error', useFallback);
-    // A fast 404 may finish before deferred JavaScript has attached its listener.
+
     if (img.complete && img.naturalWidth === 0) useFallback();
   }
-  $$('img[data-fallback]').forEach(bindPreviewFallback);
-  updateGif(); setInterval(updateGif, 60000);
 
+  $$('img[data-fallback]').forEach(bindPreviewFallback);
+
+  updateGif();
+  setInterval(updateGif, 60000);
   // ----- Jukebox: shared YouTube playback. ----
   //
 // ========================================
@@ -1325,7 +1359,7 @@ if (tvCabinet && !tvCabinet.parentElement.classList.contains('tv-cabinet-shell')
 
     replaceTvContent(iframe, channelOverlay);
     if(isModernTV())attachStreamPlayer(iframe);
-    
+
     window.SA_ANALYTICS?.track('tv_program_load', {
     program_title: current.title,
     tv_channel: current.label,
