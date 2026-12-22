@@ -5876,3 +5876,174 @@ a.project-image {
     cursor: pointer;
     text-decoration: none;
 }
+
+/* AKWA Nano — nine anodized finishes. Append to end of sa-portfolio-v2.css. */
+.ipod-device[data-ipod-color="silver"] {
+    --ipod-light: #e1e3e6;
+    --ipod-mid: #c5c8cc;
+    --ipod-dark: #8b919a;
+}
+.ipod-device .ipod-swatches [data-ipod-color="silver"] {
+    background: linear-gradient(145deg, #e1e3e6, #c5c8cc 52%, #8b919a);
+}
+
+
+.ipod-device[data-ipod-color="black"] {
+    --ipod-light: #565960;
+    --ipod-mid: #35373c;
+    --ipod-dark: #1d1f24;
+}
+.ipod-device .ipod-swatches [data-ipod-color="black"] {
+    background: linear-gradient(145deg, #565960, #35373c 52%, #1d1f24);
+}
+
+
+.ipod-device[data-ipod-color="purple"] {
+    --ipod-light: #997bd5;
+    --ipod-mid: #7050b5;
+    --ipod-dark: #4e338b;
+}
+.ipod-device .ipod-swatches [data-ipod-color="purple"] {
+    background: linear-gradient(145deg, #997bd5, #7050b5 52%, #4e338b);
+}
+
+
+.ipod-device[data-ipod-color="blue"] {
+    --ipod-light: #59c2ec;
+    --ipod-mid: #139bd2;
+    --ipod-dark: #08709c;
+}
+.ipod-device .ipod-swatches [data-ipod-color="blue"] {
+    background: linear-gradient(145deg, #59c2ec, #139bd2 52%, #08709c);
+}
+
+
+.ipod-device[data-ipod-color="green"] {
+    --ipod-light: #b2dd69;
+    --ipod-mid: #83bc35;
+    --ipod-dark: #558a20;
+}
+.ipod-device .ipod-swatches [data-ipod-color="green"] {
+    background: linear-gradient(145deg, #b2dd69, #83bc35 52%, #558a20);
+}
+
+
+.ipod-device[data-ipod-color="yellow"] {
+    --ipod-light: #ffe775;
+    --ipod-mid: #f2d329;
+    --ipod-dark: #c49e10;
+}
+.ipod-device .ipod-swatches [data-ipod-color="yellow"] {
+    background: linear-gradient(145deg, #ffe775, #f2d329 52%, #c49e10);
+}
+
+
+.ipod-device[data-ipod-color="orange"] {
+    --ipod-light: #ffb15a;
+    --ipod-mid: #ee8b22;
+    --ipod-dark: #bc5b0b;
+}
+.ipod-device .ipod-swatches [data-ipod-color="orange"] {
+    background: linear-gradient(145deg, #ffb15a, #ee8b22 52%, #bc5b0b);
+}
+
+
+.ipod-device[data-ipod-color="red"] {
+    --ipod-light: #f36273;
+    --ipod-mid: #d51e38;
+    --ipod-dark: #a41128;
+}
+.ipod-device .ipod-swatches [data-ipod-color="red"] {
+    background: linear-gradient(145deg, #f36273, #d51e38 52%, #a41128);
+}
+
+
+.ipod-device[data-ipod-color="pink"] {
+    --ipod-light: #ed8abe;
+    --ipod-mid: #d64b9a;
+    --ipod-dark: #a72b77;
+}
+.ipod-device .ipod-swatches [data-ipod-color="pink"] {
+    background: linear-gradient(145deg, #ed8abe, #d64b9a 52%, #a72b77);
+}
+
+
+
+/* Retain original hardware proportions and matching center button. */
+.ipod-device .ipod-body {
+    background:
+        repeating-linear-gradient(0deg, transparent 0 2px, #ffffff06 2px 3px),
+        linear-gradient(90deg,
+            var(--ipod-dark) 0%,
+            var(--ipod-light) 11%,
+            var(--ipod-mid) 34%,
+            var(--ipod-mid) 66%,
+            var(--ipod-light) 89%,
+            var(--ipod-dark) 100%);
+    box-shadow:
+        inset 0 0 0 1px #ffffff55,
+        inset 3px 0 5px #ffffff20,
+        5px 6px 0 var(--ipod-dark),
+        0 18px 25px #0007;
+}
+.ipod-device .ipod-wheel {
+    background: radial-gradient(circle, #fbfbf9, #e6e7e3);
+    border-color: #c8cbc9;
+    box-shadow: inset 0 1px 3px #fff, 0 2px 3px #0004;
+}
+.ipod-device .ipod-wheel button { color: #656b70; }
+.ipod-device .ipod-wheel .ipod-wheel-select {
+    background: linear-gradient(145deg, var(--ipod-light), var(--ipod-mid) 55%, var(--ipod-dark));
+    border-color: var(--ipod-dark);
+    box-shadow: inset 0 1px 2px #ffffff66, 0 1px 3px #0004;
+}
+.ipod-device .ipod-wheel .ipod-wheel-select:active {
+    background: var(--ipod-dark);
+    transform: scale(.96);
+}
+
+/* Dark wheel for the silver and black housings. */
+.ipod-device:is([data-ipod-color="silver"], [data-ipod-color="black"]) .ipod-wheel {
+    background: radial-gradient(circle, #3b3d43, #222328);
+    border-color: #26282b;
+    box-shadow: inset 0 1px 3px #ffffff28, 0 2px 3px #0005;
+}
+.ipod-device:is([data-ipod-color="silver"], [data-ipod-color="black"]) .ipod-wheel button {
+    color: #e3e5e8;
+}
+.ipod-device:is([data-ipod-color="silver"], [data-ipod-color="black"]) .ipod-wheel button:not(.ipod-wheel-select):active {
+    background: #ffffff17;
+}
+.ipod-device:is([data-ipod-color="silver"], [data-ipod-color="black"]) .ipod-wheel button:focus-visible {
+    outline-color: #e7e8eb;
+}
+.ipod-device .ipod-brand { color: #25282c; }
+.ipod-device:is([data-ipod-color="black"], [data-ipod-color="purple"], [data-ipod-color="blue"], [data-ipod-color="red"], [data-ipod-color="pink"]) .ipod-brand {
+    color: #faf6fb;
+    text-shadow: 0 1px 2px #0005;
+}
+
+/* Nine swatches in one row when space permits; wrap safely on small screens. */
+.ipod-device .ipod-color-picker {
+    max-width: 306px;
+    margin-top: 22px;
+    padding-top: 12px;
+}
+.ipod-device .ipod-swatches {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+}
+.ipod-device .ipod-swatches button {
+    width: 25px;
+    height: 25px;
+    flex: 0 0 25px;
+    border-color: #ffffff45;
+}
+.ipod-device .ipod-swatches button[aria-pressed="true"] {
+    outline: 2px solid #f3f0f5;
+    outline-offset: 2px;
+}
+/* Remove redundant Nano slogan even on older markup. */
+.ipod-device > .music-hardware-caption { display: none; }

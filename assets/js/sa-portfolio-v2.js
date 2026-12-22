@@ -1055,7 +1055,10 @@ try {
 } catch (_) {}
 
 applyIpodColor('blue');
-applyIpodColor(savedIpodColor);
+applyIpodColor(
+    savedIpodColor === 'gold' ? 'yellow' : savedIpodColor,
+    savedIpodColor === 'gold'
+);
 
 ipodColorButtons.forEach(button => {
 
