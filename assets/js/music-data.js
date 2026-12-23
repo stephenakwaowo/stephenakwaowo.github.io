@@ -1200,6 +1200,16 @@ window.SA_MUSIC = [
     "youtubeId": "nijaXoFqZ14"
   },
   {
+  "id": "sa-26ef407b4eb7",
+  "title": "U Don't Have to Call",
+  "artist": "Usher",
+  "album": "8701",
+  "year": 2002,
+  "era": "2000s",
+  "genre": "",
+  "youtubeId": "4OMWu62Ysu4"
+  },
+  {
     "id": "sa-99e5ae19d285",
     "title": "Can We Talk",
     "artist": "Tevin Campbell",
@@ -5119,6 +5129,7 @@ window.SA_MUSIC = [
     "genre": "",
     "youtubeId": "mtwxY9ankAA"
   },
+  
   {
     "id": "sa-379e963f5252",
     "title": "DEAD MAN WALKING",
@@ -5149,6 +5160,26 @@ window.SA_MUSIC = [
     "genre": "",
     "youtubeId": "HyWZggTOozU"
   },
+  {
+  "id": "sa-8f2c9d71a4b6",
+  "title": "wrong faces.",
+  "artist": "Brent Faiyaz",
+  "album": "Icon",
+  "year": 2026,
+  "era": "2020s",
+  "genre": "",
+  "youtubeId": "tdHhtTvJBDc"
+},
+{
+  "id": "sa-3e7b0a95c2d8",
+  "title": "have to.",
+  "artist": "Brent Faiyaz",
+  "album": "Icon",
+  "year": 2026,
+  "era": "2020s",
+  "genre": "",
+  "youtubeId": "-Mt4gHybwMM"
+},
   {
     "id": "sa-42cc92c7bdf7",
     "title": "Recognize",
@@ -5728,6 +5759,16 @@ window.SA_MUSIC = [
     "era": "2020s",
     "genre": "",
     "youtubeId": "4BsBpOCaTrA"
+  },
+  {
+  "id": "sa-26ef407b4eb7",
+  "title": "Petting Zoo",
+  "artist": "Justin Bieber",
+  "album": "Swag II",
+  "year": 2025,
+  "era": "2020s",
+  "genre": "",
+  "youtubeId": "4OMWu62Ysu4"
   },
   {
     "id": "sa-c541548b46cb",
