@@ -6185,3 +6185,50 @@ a.project-image {
 .ipod-device[data-ipod-finish="gloss"] .ipod-swatches {
     justify-content: center;
 }
+
+/* Explore — Vintage station typography */
+
+#jukebox-heading,
+#tv-heading {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: clamp(24px, 2.4vw, 34px);
+    font-weight: 500;
+    letter-spacing: -0.055em;
+    line-height: 1.2;
+    color: #e4e2df;
+}
+
+#jukebox-heading .station-muted,
+#tv-heading .station-muted {
+    color: #929298;
+}
+
+#jukebox-heading .accent-dot,
+#tv-heading .accent-dot {
+    color: #ad82f5;
+    display: inline;
+}
+/* ========================================
+   EXPLORE — Vintage station typography
+   ======================================== */
+
+#jukebox-heading,
+#tv-heading {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(24px, 2.4vw, 34px);
+    font-weight: 400;
+    letter-spacing: -0.055em;
+    line-height: 1.2;
+    color: #e4e2df;
+}
+
+#jukebox-heading .station-muted,
+#tv-heading .station-muted {
+    color: #929298;
+}
+
+#jukebox-heading .accent-dot,
+#tv-heading .accent-dot {
+    color: #ad82f5;
+    display: inline;
+}
