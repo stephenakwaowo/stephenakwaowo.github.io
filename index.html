@@ -243,8 +243,7 @@
 
             <p class="hero-lead">Sports Analytics &amp; Research</p>
 
-            <a class="sa-film-feature" href="#off-clock" aria-label="Explore the physical media collection, music and television">
-              <span class="sa-film-feature-art" aria-hidden="true">
+                <a class="sa-film-feature" href="#film-shelf" aria-label="Explore the physical media collection">              <span class="sa-film-feature-art" aria-hidden="true">
                 <img src="images/film-covers/002.webp" alt="">
                 <img src="images/film-covers/048.webp" alt="">
                 <img src="images/film-covers/055.webp" alt="">
@@ -343,16 +342,78 @@
 
 
 
-    <section class="offclock-section container" id="off-clock" aria-labelledby="offclock-title">
-        <div class="section-heading offclock-heading">
-            <h2 id="offclock-title">Explore</h2>
+   <section class="offclock-section container" id="explore" aria-labelledby="offclock-title">
+    <div class="section-heading offclock-heading">
+        <h2 id="offclock-title">Explore</h2>
+    </div>
+
+    <div class="era-selector">
+        <span class="mono-label">EXPLORE AN ERA</span>
+
+        <div class="era-buttons" role="group" aria-label="Choose media hardware era">
+
+            <button type="button" data-era-choice="auto" aria-pressed="true">
+                Daily rotation
+            </button>
+
+            <button type="button" data-era-choice="1970s" aria-pressed="false">
+                <span class="era-choice-label">
+                    <span>1970s</span>
+                    <small class="era-choice-years">1970–1979</small>
+                </span>
+            </button>
+
+            <button type="button" data-era-choice="1980s" aria-pressed="false">
+                <span class="era-choice-label">
+                    <span>1980s</span>
+                    <small class="era-choice-years">1980–1989</small>
+                </span>
+            </button>
+
+            <button type="button" data-era-choice="1990s" aria-pressed="false">
+                <span class="era-choice-label">
+                    <span>1990s</span>
+                    <small class="era-choice-years">1990–1998</small>
+                </span>
+            </button>
+
+            <button type="button" data-era-choice="Y2K" aria-pressed="false">
+                <span class="era-choice-label">
+                    <span>Y2K</span>
+                    <small class="era-choice-years">1999–2004</small>
+                </span>
+            </button>
+
+            <button type="button" data-era-choice="2000s" aria-pressed="false">
+                <span class="era-choice-label">
+                    <span>2000s</span>
+                    <small class="era-choice-years">2005–2009</small>
+                </span>
+            </button>
+
+            <button type="button" data-era-choice="2020s" aria-pressed="false">
+                <span class="era-choice-label">
+                    <span>Modern</span>
+                    <small class="era-choice-years">2010–Present</small>
+                </span>
+            </button>
+
         </div>
-          <div class="era-selector"><span class="mono-label">EXPLORE AN ERA</span><div class="era-buttons" role="group" aria-label="Choose media hardware era"><button type="button" data-era-choice="auto" aria-pressed="true">Daily rotation</button><button type="button" data-era-choice="1970s" aria-pressed="false"><span class="era-choice-label"><span>1970s</span><small class="era-choice-years">1970–1979</small></span></button><button type="button" data-era-choice="1980s" aria-pressed="false"><span class="era-choice-label"><span>1980s</span><small class="era-choice-years">1980–1989</small></span></button><button type="button" data-era-choice="1990s" aria-pressed="false"><span class="era-choice-label"><span>1990s</span><small class="era-choice-years">1990–1998</small></span></button><button type="button" data-era-choice="Y2K" aria-pressed="false"><span class="era-choice-label"><span>Y2K</span><small class="era-choice-years">1999–2004</small></span></button><button type="button" data-era-choice="2000s" aria-pressed="false"><span class="era-choice-label"><span>2000s</span><small class="era-choice-years">2005–2009</small></span></button><button type="button" data-era-choice="2020s" aria-pressed="false"><span class="era-choice-label"><span>Modern</span><small class="era-choice-years">2010–Present</small></span></button></div><p id="era-selection-note" aria-live="polite"></p></div>
-<div class="media-grid">
+
+        <p id="era-selection-note" aria-live="polite"></p>
+    </div>
+
+    <div class="media-grid">
         <article class="media-panel jukebox-panel" id="explore-music" aria-labelledby="jukebox-heading">
-          <div class="media-panel-head"><span>STATION 01 / THE JUKEBOX</span><span class="led-dot" aria-hidden="true"></span></div>
-        <h3 id="jukebox-heading">On <span class="station-muted">Rotation</span><span class="accent-dot">.</span></h3>
-        <p class="station-era" id="jukebox-era-label"></p>
+
+            <div class="media-panel-head">
+                <span>STATION 01 / THE JUKEBOX</span>
+                <span class="led-dot" aria-hidden="true"></span>
+            </div>
+
+            <h3 id="jukebox-heading">On <span class="station-muted">Rotation</span><span class="accent-dot">.</span></h3>
+
+            <p class="station-era" id="jukebox-era-label"></p>
 
 
 
@@ -1166,7 +1227,7 @@
           if (link.hash === hash) link.setAttribute('aria-current', 'location');
           else link.removeAttribute('aria-current');
         });
-        if (['#explore-music','#explore-tv','#film-shelf','#off-clock'].includes(hash)) {
+        if (['#explore-music','#explore-tv','#film-shelf','#explore-films'].includes(hash)) {
           const explore = nav.querySelector('.sa-explore-nav');
           if (explore) explore.open = true;
         }
