@@ -36,7 +36,10 @@
     detail.addEventListener('click',e=>{if(e.target===detail)detail.close()});
     detail.addEventListener('close',()=>{if(invoker?.isConnected)invoker.focus({preventScroll:true});invoker=null});
     function makeArt(f, enlarged=false) {
-      const a=ART[f.position];
+      const a = ART[f.position] || {
+      path: `images/film-covers/${String(f.position).padStart(3, '0')}.webp`,
+      kind: 'poster'
+    };
       const artwork=node('span','fs2-case'+(enlarged?' fs2-case-large':''));
       artwork.dataset.edition=kind(f);
       const fallback=node('span','fs2-art-unavailable',f.name);

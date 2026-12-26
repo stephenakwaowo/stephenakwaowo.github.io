@@ -692,5 +692,33 @@ window.PHYSICAL_FILMS = [
     "edition": "Criterion Collection",
     "criterion": true,
     "steelbook": false
-  }
+  },
+  {
+  "position": 78,
+  "name": "Django Unchained",
+  "year": 2012,
+  "url": "https://boxd.it/2cCk",
+  "edition": "Christmas gift from Victor🎅🏾",
+  "criterion": false,
+  "steelbook": false
+},
+{
+  "position": 79,
+  "name": "The Odyssey",
+  "year": 2026,
+  "url": "https://boxd.it/QFQU",
+  "edition": "Christmas gift from Victor🎅🏾",
+  "criterion": false,
+  "steelbook": false
+},
+{
+  "position": 80,
+  "name": "The Dark Knight Rises",
+  "year": 2012,
+  "url": "https://boxd.it/H3m",
+  "edition": "Christmas gift from Victoria🎅🏾",
+  "criterion": false,
+  "steelbook": false
+},
+
 ];

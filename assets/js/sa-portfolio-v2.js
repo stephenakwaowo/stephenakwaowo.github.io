@@ -57,7 +57,6 @@ setSidebar(localStorage.getItem('sidebarCollapsed') === 'true');
     'images/brodie_4.gif',
     'images/brodie_5.gif',
     'images/brodie_6.gif',
-    'images/brodie_7.gif',
     'images/brodie_8.webp',
     'images/brodie_9.gif',
     'images/brodie_10.gif',
