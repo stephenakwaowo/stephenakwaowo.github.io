@@ -1210,6 +1210,16 @@ window.SA_MUSIC = [
   "youtubeId": "4OMWu62Ysu4"
   },
   {
+  "id": "sa-26ef407b4eb7",
+  "title": "Papers",
+  "artist": "Usher",
+  "album": "Raymond v. Raymond",
+  "year": 2010,
+  "era": "2010s",
+  "genre": "R&B",
+  "youtubeId": "AAqoGePi-bs"
+  },
+  {
     "id": "sa-99e5ae19d285",
     "title": "Can We Talk",
     "artist": "Tevin Campbell",
@@ -2638,6 +2648,26 @@ window.SA_MUSIC = [
     "era": "2000s",
     "genre": "",
     "youtubeId": "ahKLoHh4Hjo"
+  },
+  {
+  "id": "sa-26ef407b4eb7",
+  "title": "The Commander",
+  "artist": "Kid Cudi",
+  "album": "Passion, Pain & Demon Slayin'",
+  "year": 2016,
+  "era": "2010s",
+  "genre": "Hip Hop",
+  "youtubeId": "7wDvyuo_FK4"
+  },
+  {
+  "id": "sa-26ef407b4eb7",
+  "title": "By Design",
+  "artist": "Kid Cudi",
+  "album": "Pain, Passion & Demon Slayin'",
+  "year": 2016,
+  "era": "2010s",
+  "genre": "Hip Hop",
+  "youtubeId": "vrSmvjGV-ls"
   },
   {
     "id": "sa-cfbaeab3fc18",
@@ -4980,6 +5010,16 @@ window.SA_MUSIC = [
     "youtubeId": "ZkJHEUKtvXI"
   },
   {
+  "id": "sa-26ef407b4eb7",
+  "title": "Call Back",
+  "artist": "Don Toliver",
+  "album": "OCTANE",
+  "year": 2026,
+  "era": "2020s",
+  "genre": "Hip Hop",
+  "youtubeId": "gQRGQynSWmg"
+  },
+  {
     "id": "sa-50cffafcbc12",
     "title": "See You Again",
     "artist": "Tyler, The Creator",
@@ -5569,6 +5609,26 @@ window.SA_MUSIC = [
     "era": "2020s",
     "genre": "",
     "youtubeId": "KRU-6509ZiI"
+  },
+  {
+  "id": "sa-26ef407b4eb7",
+  "title": "4me 4me",
+  "artist": "Malcolm Todd",
+  "album": "Sweet Boy",
+  "year": 2024,
+  "era": "2020s",
+  "genre": "Pop",
+  "youtubeId": "y9hF_q12qMg"
+  },
+  {
+  "id": "sa-26ef407b4eb7",
+  "title": "You Owe Me",
+  "artist": "Malcolm Todd",
+  "album": "You Owe Me",
+  "year": 2024,
+  "era": "2020s",
+  "genre": "Pop",
+  "youtubeId": "aM9zaRKYppo"
   },
   {
     "id": "sa-ca802aa1e7e2",
