@@ -2650,7 +2650,7 @@ window.SA_MUSIC = [
     "youtubeId": "ahKLoHh4Hjo"
   },
   {
-  "id": "sa-26ef407b4eb7",
+  "id": "sa-kid-cudi-commander",
   "title": "The Commander",
   "artist": "Kid Cudi",
   "album": "Passion, Pain & Demon Slayin'",
@@ -2660,7 +2660,7 @@ window.SA_MUSIC = [
   "youtubeId": "7wDvyuo_FK4"
   },
   {
-  "id": "sa-26ef407b4eb7",
+  "id": "sa-kid-cudi-by-design",
   "title": "By Design",
   "artist": "Kid Cudi",
   "album": "Pain, Passion & Demon Slayin'",
@@ -2671,7 +2671,7 @@ window.SA_MUSIC = [
   },
   {
     "id": "sa-cfbaeab3fc18",
-    "title": "Successful",
+    "title": "Successful", 
     "artist": "Drake ft. Trey Songz & Lil Wayne",
     "album": "So Far Gone",
     "year": 2009,
@@ -5010,7 +5010,7 @@ window.SA_MUSIC = [
     "youtubeId": "ZkJHEUKtvXI"
   },
   {
-  "id": "sa-26ef407b4eb7",
+  "id": "sa-don-toliver-call-back",
   "title": "Call Back",
   "artist": "Don Toliver",
   "album": "OCTANE",
@@ -5611,7 +5611,7 @@ window.SA_MUSIC = [
     "youtubeId": "KRU-6509ZiI"
   },
   {
-  "id": "sa-26ef407b4eb7",
+  "id": "sa-malcolm-todd-4me-4me",
   "title": "4me 4me",
   "artist": "Malcolm Todd",
   "album": "Sweet Boy",
@@ -5621,7 +5621,7 @@ window.SA_MUSIC = [
   "youtubeId": "y9hF_q12qMg"
   },
   {
-  "id": "sa-26ef407b4eb7",
+  "id": "sa-malcolm-todd-you-owe-me",
   "title": "You Owe Me",
   "artist": "Malcolm Todd",
   "album": "You Owe Me",
