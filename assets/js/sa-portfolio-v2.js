@@ -183,7 +183,7 @@ const musicModels = [
     { era: '1980s', skin: 'walkman', name: 'Cassette Walkman' },
     { era: '1990s', skin: 'boombox', name: 'CD Boombox' },
     { era: 'Y2K', skin: 'discman', name: 'Discman' },
-    { era: '2000s', skin: 'ipod', name: 'iPod Mini' },
+    { era: '2000s', skin: 'ipod', name: 'AKWA' },
     { era: '2020s', skin: 'streaming', name: 'SA Music' }
 ];
 
@@ -538,7 +538,7 @@ discmanColorButtons.forEach(button => {
 
 
 // ========================================
-// AKWA Nano — Library and Now Playing
+// AKWA — Library and Now Playing
 // ========================================
 const ipodDevice = $('.ipod-device');
 let nanoDarkMode=false;
@@ -584,7 +584,7 @@ function ipodAlbums(tracks) {
 }
 const ipodAlbumGroups=ipodAlbums(ipodTracks);
 let ipodState=window.SA_MUSIC_ENGINE?.getState()||{state:'idle',elapsed:0,duration:0};
-let ipodPage={type:'menu',title:'AKWA Nano',selection:0};
+let ipodPage={type:'menu',title:'AKWA',selection:0};
 let ipodBackStack=[];
 let ipodEntries=[],ipodScrubbing=false,ipodScrubTrack=-1,ipodVolumeTimer=null,ipodBacklightTimer=null;
 let ipodRecent=[];
@@ -623,7 +623,7 @@ function ipodVolumeBy(direction){
     }
     ipodLight();
 }
-// AKWA Nano — verified album artwork with release and recording fallbacks.
+// AKWA — verified album artwork with release and recording fallbacks.
 const ipodCoverCache=new Map();
 let ipodCoverTimer=null,ipodCoverNext=0,ipodCoverSerial=Promise.resolve();
 const ipodLeadArtist=value=>String(value||'').split(/\s+(?:feat\.?|ft\.?|featuring)\s+/i)[0].trim();
@@ -742,7 +742,7 @@ function ipodPush(type,title,tracks=null){
 }
 function ipodBack(){
     if(ipodBackStack.length)ipodPage=ipodBackStack.pop();
-    else ipodPage={type:'menu',title:'AKWA Nano',selection:0};
+    else ipodPage={type:'menu',title:'AKWA',selection:0};
     renderIpod();
 }
 function ipodPlaying(){
@@ -865,7 +865,7 @@ function renderIpod(){
     }
     if(ipodPage.type==='about'){
         const about=document.createElement('div');about.className='ipod-about';
-        about.innerHTML=`<strong>AKWA Nano</strong><br>${ipodTracks.length} songs<br>6 eras<br>Curated by Stephen`;
+        about.innerHTML=`<strong>AKWA</strong><br>${ipodTracks.length} songs<br>6 eras<br>Curated by Stephen`;
         ipodContent.append(about);return;
     }
     if(ipodPage.type==='search'){
@@ -994,12 +994,12 @@ ipodWheel.addEventListener('click',event=>{
 ipodDevice.addEventListener('pointerdown',ipodLight);
 ipodDevice.addEventListener('keydown',ipodLight);
 ipodWheel.addEventListener('wheel',ipodLight,{passive:true});
-const nanoBrand=ipodDevice.querySelector('.ipod-brand');if(nanoBrand)nanoBrand.textContent='AKWA nano';
+const nanoBrand=ipodDevice.querySelector('.ipod-brand');if(nanoBrand)nanoBrand.textContent='AKWA';
 document.addEventListener('sa-music-state',event=>{ipodState=event.detail;ipodRememberTrack();updateIpodNowPlaying();});
 renderIpod();
 
 // ========================================
-// AKWA Nano — Saved finish and color
+// AKWA — Saved finish and color
 // ========================================
 {
     const picker = ipodDevice.querySelector('.ipod-color-picker');
@@ -1743,7 +1743,7 @@ function eraDisplayLabel(era) {
 function updateEraLabels() {
     const music = $('.jukebox-panel');
     const tv = $('.tv-panel');
-    const musicNames = {turntable:'AKWA Hi-Fi 33',walkman:'AKWA Stereo 80',boombox:'AKWA Mega Bass',discman:'AKWA CD Digital',ipod:'AKWA Nano',streaming:'SA Music'};
+    const musicNames = {turntable:'AKWA Hi-Fi 33',walkman:'AKWA Stereo 80',boombox:'AKWA Mega Bass',discman:'AKWA CD Digital',ipod:'AKWA',streaming:'SA Music'};
     const tvNames = {woodgrain:'AKWA Colorvision',portable:'AKWA Portable Color',classic:'AKWA Vision',translucent:'AKWA Crystal',silver:'AKWA Flatvision',modern:'SA Stream'};
     const musicName = musicNames[music.dataset.musicSkin];
     const tvName = tvNames[tv.dataset.tvSkin];
