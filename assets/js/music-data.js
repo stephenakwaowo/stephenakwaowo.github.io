@@ -5150,6 +5150,16 @@ window.SA_MUSIC = [
     "youtubeId": "Fx3b85eDQvw"
   },
   {
+  "id": "sa-frank-ocean-ft-andre-3000-pink-matter",
+  "title": "Pink Matter",
+  "artist": "Frank Ocean ft. André 3000",
+  "album": "channel ORANGE",
+  "year": 2012,
+  "era": "2010s",
+  "genre": "R&B",
+  "youtubeId": "uaLV003llhY"
+  },
+  {
     "id": "sa-55bfdda11fa1",
     "title": "Clouded",
     "artist": "Brent Faiyaz",
